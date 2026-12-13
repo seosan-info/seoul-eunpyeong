@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>은평구 버스노선표 — 시내버스 113개 노선 · 정류장 2,162곳 · 시외·고속·공항버스 | 은평구 생활정보</title>
+<meta name="description" content="은평구 시내버스 113개 노선의 기점·종점과 정류장 2,162곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외·고속·공항 노선 4개의 행선지·요금·출발 시각도 함께 실었습니다. ">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/seoul-eunpyeong/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="은평구 버스노선표 — 시내버스 113개 노선 · 정류장 2,162곳 · 시외·고속·공항버스 | 은평구 생활정보">
+<meta property="og:description" content="은평구 시내버스 113개 노선의 기점·종점과 정류장 2,162곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외·고속·공항 노선 4개의 행선지·요금·출발 시각도 함께 실었습니다. ">
+<meta property="og:url" content="https://seosan-info.github.io/seoul-eunpyeong/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "은평구 생활정보", "item": "https://seosan-info.github.io/seoul-eunpyeong/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/seoul-eunpyeong/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/seoul-eunpyeong/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 은평구 생활정보 열기</a>
+<p class="site">은평구 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>은평구 버스노선표 — 시내버스 113개 노선 · 정류장 2,162곳 · 시외·고속·공항버스</h1>
+<p class="lead">은평구 시내버스 113개 노선의 기점·종점과 정류장 2,162곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외·고속·공항 노선 4개의 행선지·요금·출발 시각도 함께 실었습니다. </p>
+<p class="stamp">자료 기준 2026-12-13 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>터미널 안내</h2>
+<p class="desc">6012 공항버스 · GTX-A 연신내역 — 구파발역(롯데몰)·연신내역·불광역·은평구청 — 서울 은평구 통일로 일대 · 공항리무진 02-2664-9898 · 2026. 12. 13.</p>
+<h2>터미널·예매처 안내</h2>
+<p class="note">출발 시각과 예매는 버스타고·티머니GO 등 공식 예매처에서 확인하세요.</p>
+<p class="note">시외버스는 버스타고·티머니GO, 고속버스는 코버스에서 좌석과 출발 시각을 확인하고 예매합니다.</p><p class="links"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고(시외 예매)</a><a href="https://www.tmoneygo.com/" target="_blank" rel="nofollow noopener">티머니GO</a><a href="https://www.kobus.co.kr/mrs/rotinf.do" target="_blank" rel="nofollow noopener">코버스(고속 예매)</a></p>
+<h2>시외·고속·공항 노선 시간표</h2>
+<p class="note">터미널(역)에서 출발하는 노선별 시각입니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>구분</th><th>요금</th><th>소요</th><th>출발 시각</th><th>횟수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell">구파발역 → 인천공항 (6012)</td><td class="cell">공항</td><td class="cell">성인 17,000원</td><td class="cell">구파발역에서 약 1시간 25분</td><td class="cell">-</td><td class="cell">-</td><td class="cell">인천공항 T1 1층 6A-1, T2 지하 1층 30번 승차홈. 연신내역은 04:38, 불광역은 04:42, 은평구청은 04:37·04:50에 출발합니다. 예약 없이 교통카드로 탑니다.</td></tr>
+<tr><td class="cell">연신내역 → 서울역 (GTX-A)</td><td class="cell">고속</td><td class="cell">교통카드 운임 (GTX-A 요금)</td><td class="cell">약 5분</td><td class="cell">-</td><td class="cell">-</td><td class="cell">배차는 출퇴근 시간대 3~6분, 그 밖에는 6~10분입니다. 서울역에서 KTX·공항철도로 갈아탈 수 있습니다.</td></tr>
+<tr><td class="cell">서울역 → 부산·광주송정·강릉 (KTX)</td><td class="cell">고속</td><td class="cell">노선별 상이</td><td class="cell">연신내역에서 서울역까지 5분</td><td class="cell">-</td><td class="cell">-</td><td class="cell">은평구에는 KTX 역이 없습니다. 연신내역 GTX-A로 서울역까지 약 5분 걸립니다. 출발 시각은 코레일 예매에서 가는 날짜를 골라 확인하세요.</td></tr>
+<tr><td class="cell">시외버스 — 은평구에는 터미널이 없습니다</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">-</td><td class="cell">-</td><td class="cell">-</td><td class="cell">은평구에서 가장 가까운 시외버스 터미널은 서울역(연신내역 GTX-A 5분)과 고양종합터미널입니다. 노선과 시각은 버스타고에서 확인하세요.</td></tr>
+</tbody></table></div>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 113개와 정류장 2,162곳입니다. 자료 기준 2026-12-13. 출처: 서울시 버스정보시스템(BIS) 공개자료 — T Data 서울교통빅데이터플랫폼 정류장·노선·노선정류장 마스터(2026-12-13 내려받음).</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">270</td><td class="cell">간선</td><td class="cell">수색교</td><td class="cell">수색교</td><td class="cell">6</td></tr>
+<tr><td class="cell">470</td><td class="cell">간선</td><td class="cell">수색교</td><td class="cell">수색교</td><td class="cell">6</td></tr>
+<tr><td class="cell">571</td><td class="cell">간선</td><td class="cell">연서중학교입구</td><td class="cell">증산종합시장.증산중학교입구</td><td class="cell">47</td></tr>
+<tr><td class="cell">700</td><td class="cell">간선</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">8</td></tr>
+<tr><td class="cell">701</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">44</td></tr>
+<tr><td class="cell">703</td><td class="cell">간선</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">20</td></tr>
+<tr><td class="cell">704</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">50</td></tr>
+<tr><td class="cell">705</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">22</td></tr>
+<tr><td class="cell">706</td><td class="cell">간선</td><td class="cell">은덕교.금암문화공원</td><td class="cell">은덕교.금암문화공원</td><td class="cell">43</td></tr>
+<tr><td class="cell">707</td><td class="cell">간선</td><td class="cell">서울경찰청86.87기동대.우남아파트</td><td class="cell">서울경찰청86.87기동대.우남아파트</td><td class="cell">22</td></tr>
+<tr><td class="cell">708</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">40</td></tr>
+<tr><td class="cell">709</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">44</td></tr>
+<tr><td class="cell">720</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">41</td></tr>
+<tr><td class="cell">740</td><td class="cell">간선</td><td class="cell">수색교</td><td class="cell">수색교</td><td class="cell">6</td></tr>
+<tr><td class="cell">741</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">22</td></tr>
+<tr><td class="cell">742</td><td class="cell">간선</td><td class="cell">선진운수종점</td><td class="cell">선진운수종점</td><td class="cell">21</td></tr>
+<tr><td class="cell">752</td><td class="cell">간선</td><td class="cell">선진운수종점</td><td class="cell">선진운수종점</td><td class="cell">18</td></tr>
+<tr><td class="cell">753</td><td class="cell">간선</td><td class="cell">구산동사거리</td><td class="cell">선진운수종점</td><td class="cell">39</td></tr>
+<tr><td class="cell">760</td><td class="cell">간선</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">2</td></tr>
+<tr><td class="cell">761</td><td class="cell">간선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">32</td></tr>
+<tr><td class="cell">771</td><td class="cell">간선</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">2</td></tr>
+<tr><td class="cell">17파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">16</td></tr>
+<tr><td class="cell">19양주</td><td class="cell">경기</td><td class="cell">래미안922동앞</td><td class="cell">롯데캐슬820동앞</td><td class="cell">7</td></tr>
+<tr><td class="cell">30파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">17</td></tr>
+<tr><td class="cell">31파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">16</td></tr>
+<tr><td class="cell">6005</td><td class="cell">공항</td><td class="cell">수색교</td><td class="cell">수색교</td><td class="cell">6</td></tr>
+<tr><td class="cell">6012</td><td class="cell">공항</td><td class="cell">구파발역.롯데몰</td><td class="cell">구파발역.롯데몰</td><td class="cell">29</td></tr>
+<tr><td class="cell">65고양</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">8</td></tr>
+<tr><td class="cell">66파주</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">8</td></tr>
+<tr><td class="cell">7011</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">3</td></tr>
+<tr><td class="cell">7016</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">3</td></tr>
+<tr><td class="cell">7017</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">27</td></tr>
+<tr><td class="cell">7018</td><td class="cell">지선</td><td class="cell">연서중학교입구</td><td class="cell">와산교</td><td class="cell">11</td></tr>
+<tr><td class="cell">7019</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">33</td></tr>
+<tr><td class="cell">7021</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">23</td></tr>
+<tr><td class="cell">7022</td><td class="cell">지선</td><td class="cell">선진운수종점</td><td class="cell">선진운수종점</td><td class="cell">34</td></tr>
+<tr><td class="cell">7025</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">은평권역공영차고지</td><td class="cell">27</td></tr>
+<tr><td class="cell">702A</td><td class="cell">간선</td><td class="cell">서울경찰청86.87기동대.우남아파트</td><td class="cell">서울경찰청86.87기동대.우남아파트</td><td class="cell">31</td></tr>
+<tr><td class="cell">702B</td><td class="cell">간선</td><td class="cell">서울경찰청86.87기동대.우남아파트</td><td class="cell">서울경찰청86.87기동대.우남아파트</td><td class="cell">31</td></tr>
+<tr><td class="cell">7211</td><td class="cell">지선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">55</td></tr>
+<tr><td class="cell">7212</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">은평권역공영차고지</td><td class="cell">52</td></tr>
+<tr><td class="cell">750A</td><td class="cell">간선</td><td class="cell">수색교</td><td class="cell">수색교</td><td class="cell">6</td></tr>
+<tr><td class="cell">750B</td><td class="cell">간선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">9</td></tr>
+<tr><td class="cell">7611</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">23</td></tr>
+<tr><td class="cell">7613</td><td class="cell">지선</td><td class="cell">선진운수종점</td><td class="cell">구산동사거리</td><td class="cell">38</td></tr>
+<tr><td class="cell">7715</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">은평권역공영차고지</td><td class="cell">41</td></tr>
+<tr><td class="cell">7719</td><td class="cell">지선</td><td class="cell">응암정보도서관</td><td class="cell">대림시장</td><td class="cell">26</td></tr>
+<tr><td class="cell">7720</td><td class="cell">지선</td><td class="cell">선진운수종점</td><td class="cell">선진운수종점</td><td class="cell">50</td></tr>
+<tr><td class="cell">7722</td><td class="cell">지선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">48</td></tr>
+<tr><td class="cell">7723</td><td class="cell">지선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">39</td></tr>
+<tr><td class="cell">7726</td><td class="cell">지선</td><td class="cell">수색교</td><td class="cell">수색교</td><td class="cell">6</td></tr>
+<tr><td class="cell">7727</td><td class="cell">지선</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">8</td></tr>
+<tr><td class="cell">7728</td><td class="cell">지선</td><td class="cell">덕산중학교.씨티아파트</td><td class="cell">덕산중학교.두산위브아파트</td><td class="cell">14</td></tr>
+<tr><td class="cell">7730</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">28</td></tr>
+<tr><td class="cell">7734</td><td class="cell">지선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">66</td></tr>
+<tr><td class="cell">7737</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">3</td></tr>
+<tr><td class="cell">7738</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">9</td></tr>
+<tr><td class="cell">7739</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">9</td></tr>
+<tr><td class="cell">82고양</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">8</td></tr>
+<tr><td class="cell">8771</td><td class="cell">지선</td><td class="cell">구산중학교.구산교회</td><td class="cell">녹번역</td><td class="cell">12</td></tr>
+<tr><td class="cell">8772</td><td class="cell">지선</td><td class="cell">진관공영차고지</td><td class="cell">진관공영차고지</td><td class="cell">27</td></tr>
+<tr><td class="cell">8774</td><td class="cell">지선</td><td class="cell">선진운수종점</td><td class="cell">구산사거리</td><td class="cell">48</td></tr>
+<tr><td class="cell">9711</td><td class="cell">광역</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">2</td></tr>
+<tr><td class="cell">은평02</td><td class="cell">마을</td><td class="cell">상신초교.두산.한신아파트</td><td class="cell">상신초교.두산.한신아파트</td><td class="cell">36</td></tr>
+<tr><td class="cell">은평04</td><td class="cell">마을</td><td class="cell">경향파크아파트</td><td class="cell">대동슈퍼</td><td class="cell">25</td></tr>
+<tr><td class="cell">은평05</td><td class="cell">마을</td><td class="cell">힐스테이트302동앞</td><td class="cell">힐스테이트302동앞</td><td class="cell">34</td></tr>
+<tr><td class="cell">은평06</td><td class="cell">마을</td><td class="cell">불광동팀수양관</td><td class="cell">불광중학교</td><td class="cell">20</td></tr>
+<tr><td class="cell">은평07</td><td class="cell">마을</td><td class="cell">삼성래미안아파트</td><td class="cell">행정연구원건너편</td><td class="cell">14</td></tr>
+<tr><td class="cell">은평09</td><td class="cell">마을</td><td class="cell">대림e편한세상1단지</td><td class="cell">대림e편한세상1단지</td><td class="cell">26</td></tr>
+<tr><td class="cell">은평10</td><td class="cell">마을</td><td class="cell">숭실고등학교</td><td class="cell">숭실고등학교입구</td><td class="cell">19</td></tr>
+<tr><td class="cell">374파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">3</td></tr>
+<tr><td class="cell">567파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">19</td></tr>
+<tr><td class="cell">7013A</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">은평공영차고지(가상)</td><td class="cell">4</td></tr>
+<tr><td class="cell">7013B</td><td class="cell">지선</td><td class="cell">은평공영차고지</td><td class="cell">은평공영차고지(가상)</td><td class="cell">4</td></tr>
+<tr><td class="cell">730고양</td><td class="cell">경기</td><td class="cell">래미안922동앞</td><td class="cell">롯데캐슬820동앞</td><td class="cell">12</td></tr>
+<tr><td class="cell">790파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">20</td></tr>
+<tr><td class="cell">799파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">21</td></tr>
+<tr><td class="cell">고양064</td><td class="cell">경기</td><td class="cell">수색역앞</td><td class="cell">수색역앞</td><td class="cell">5</td></tr>
+<tr><td class="cell">1000고양</td><td class="cell">경기</td><td class="cell">디지털미디어시티역</td><td class="cell">디지털미디어시티역</td><td class="cell">3</td></tr>
+<tr><td class="cell">1200고양</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">5</td></tr>
+<tr><td class="cell">19-1양주</td><td class="cell">경기</td><td class="cell">래미안922동앞</td><td class="cell">롯데캐슬820동앞</td><td class="cell">7</td></tr>
+<tr><td class="cell">1900고양</td><td class="cell">경기</td><td class="cell">디지털미디어시티역</td><td class="cell">디지털미디어시티역</td><td class="cell">3</td></tr>
+<tr><td class="cell">3400파주</td><td class="cell">경기</td><td class="cell">디지털미디어시티역</td><td class="cell">디지털미디어시티역</td><td class="cell">2</td></tr>
+<tr><td class="cell">360의정부</td><td class="cell">경기</td><td class="cell">래미안922동앞</td><td class="cell">롯데캐슬820동앞</td><td class="cell">19</td></tr>
+<tr><td class="cell">7111파주</td><td class="cell">경기</td><td class="cell">디지털미디어시티역</td><td class="cell">디지털미디어시티역</td><td class="cell">2</td></tr>
+<tr><td class="cell">7200파주</td><td class="cell">경기</td><td class="cell">디지털미디어시티역</td><td class="cell">디지털미디어시티역</td><td class="cell">2</td></tr>
+<tr><td class="cell">7602고양</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">2</td></tr>
+<tr><td class="cell">8773출근</td><td class="cell">지선</td><td class="cell">선진운수종점</td><td class="cell">선진운수종점</td><td class="cell">48</td></tr>
+<tr><td class="cell">8773퇴근</td><td class="cell">지선</td><td class="cell">선진운수종점</td><td class="cell">선진운수종점</td><td class="cell">48</td></tr>
+<tr><td class="cell">9709파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">20</td></tr>
+<tr><td class="cell">9710파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">20</td></tr>
+<tr><td class="cell">N999고양</td><td class="cell">경기</td><td class="cell">구파발역.롯데몰</td><td class="cell">구파발역(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">고양022B</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">2</td></tr>
+<tr><td class="cell">고양075A</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">9</td></tr>
+<tr><td class="cell">고양075B</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">9</td></tr>
+<tr><td class="cell">고양077B</td><td class="cell">경기</td><td class="cell">입곡삼거리</td><td class="cell">삼천리골입구56사단북한산부대</td><td class="cell">8</td></tr>
+<tr><td class="cell">새벽A741</td><td class="cell">간선</td><td class="cell">구파발역입구</td><td class="cell">구파발역입구</td><td class="cell">8</td></tr>
+<tr><td class="cell">서울08출근</td><td class="cell">간선</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">디지털미디어시티역</td><td class="cell">3</td></tr>
+<tr><td class="cell">서울08퇴근</td><td class="cell">간선</td><td class="cell">디지털미디어시티역</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">3</td></tr>
+<tr><td class="cell">양주15-1</td><td class="cell">경기</td><td class="cell">구파발역2번출구</td><td class="cell">구파발역.롯데몰</td><td class="cell">6</td></tr>
+<tr><td class="cell">양주37양주</td><td class="cell">경기</td><td class="cell">북한산성입구교차로</td><td class="cell">북한산성입구교차로</td><td class="cell">34</td></tr>
+<tr><td class="cell">은평03-1</td><td class="cell">마을</td><td class="cell">12번지건영아파트</td><td class="cell">12번지건영아파트</td><td class="cell">22</td></tr>
+<tr><td class="cell">은평03-2</td><td class="cell">마을</td><td class="cell">은평성모병원</td><td class="cell">은평성모병원</td><td class="cell">14</td></tr>
+<tr><td class="cell">은평08-1</td><td class="cell">마을</td><td class="cell">힐스테이트302동앞</td><td class="cell">힐스테이트302동앞</td><td class="cell">23</td></tr>
+<tr><td class="cell">은평08-2</td><td class="cell">마을</td><td class="cell">힐스테이트302동앞</td><td class="cell">힐스테이트302동앞</td><td class="cell">26</td></tr>
+<tr><td class="cell">9709N파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">19</td></tr>
+<tr><td class="cell">M7111파주</td><td class="cell">경기</td><td class="cell">증산교교차로(미정차)</td><td class="cell">증산교교차로(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">M7119고양</td><td class="cell">경기</td><td class="cell">증산교교차로(미정차)</td><td class="cell">증산교교차로(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">M7154파주</td><td class="cell">경기</td><td class="cell">증산교교차로(미정차)</td><td class="cell">증산교교차로(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">9710-1파주</td><td class="cell">경기</td><td class="cell">은평뉴타운10단지</td><td class="cell">은평뉴타운10단지</td><td class="cell">20</td></tr>
+<tr><td class="cell">고양075A(향동)</td><td class="cell">경기</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">덕은교.은평차고지앞</td><td class="cell">9</td></tr>
+<tr><td class="cell">M7111(예약)파주</td><td class="cell">경기</td><td class="cell">증산교교차로(미정차)</td><td class="cell">증산교교차로(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">M7119(예약)고양</td><td class="cell">경기</td><td class="cell">증산교교차로(미정차)</td><td class="cell">증산교교차로(미정차)</td><td class="cell">2</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">270번 <span class="meta">간선</span></p>
+<p class="desc"><b>수색교 → 수색교</b> (6개 정류장) — 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교</p>
+<p class="links"><a href="https://map.kakao.com/?q=270%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">470번 <span class="meta">간선</span></p>
+<p class="desc"><b>수색교 → 수색교</b> (6개 정류장) — 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교</p>
+<p class="links"><a href="https://map.kakao.com/?q=470%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">571번 <span class="meta">간선</span></p>
+<p class="desc"><b>연서중학교입구 → 증산종합시장.증산중학교입구</b> (47개 정류장) — 연서중학교입구 · 와산교 · 새절역.숭실고입구 · 신흥시장 · 응암역.신사오거리 · 역촌초등학교 · 역말사거리 · 구산역2번출구.예일여고 · 구산역1번출구 · 대조동주민센터 · 연신내역.로데오거리 · 연서시장 · 종로약국 · 불광지구대 · 북한산대창센시티아파트 · 은평경찰서 · 신도초중교입구.한국고전번역원 · 은평구민체육센터앞 · 은진초교입구.은뜨락도서관 · 구파발역입구 · 은평뉴타운10단지 · 진관공영차고지 · 진관공영차고지 · 은평뉴타운10단지 · 구파발역입구 · 은진초교입구.은뜨락도서관 · 은평구민체육센터앞 · 신도초중교입구.한국고전번역원 · 은평경찰서 · 연신초등학교 · 불광지구대 · 새장골유래비 · 연서시장 · 연신내역.로데오거리 · 은평연세병원 · 구산역4번출구 · 구산역3번출구.예일여고 · 역말사거리 · 역촌초등학교 · 응암역2번출구 · 응암역.신사오거리 · 신흥시장 · 새절역 · 와산교 · 연서중학교입구 · 증산역.증산동주민센터 · 증산종합시장.증산중학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=571%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">700번 <span class="meta">간선</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (8개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=700%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">701번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (44개 정류장) — 진관공영차고지 · 은덕교.금암문화공원 · 진관중고교약수사입구 · 진관초교입구 · 푸르지오625동앞.관음사입구 · 삼천리골입구56사단북한산부대 · 입곡삼거리 · 하나고.삼천사.진관사입구 · 제각말5단지.은평뉴타운도서관 · 신도중학교 · 폭포동.은평노인종합복지관 · 은평경찰서 · 연신초등학교 · 불광지구대 · 새장골유래비 · 연서시장 · 연신내역 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역 · 연서시장 · 종로약국 · 불광지구대 · 북한산대창센시티아파트 · 은평경찰서 · 폭포동 · 은평노인종합복지관.신도중학교 · 기자촌11단지앞 · 제각말5단지.은평뉴타운도서관 · 하나고.삼천사.진관사입구 · 삼천리골입구56사단북한산부대 · 푸르지오618동앞.관음사입구 · 진관초교관음사입구 · 진관중고교약수사입구 · 은덕교.금암문화공원 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=701%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">703번 <span class="meta">간선</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (20개 정류장) — 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=703%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">704번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (50개 정류장) — 진관공영차고지 · 은덕교.금암문화공원 · 진관중고교약수사입구 · 진관초교입구 · 푸르지오625동앞.관음사입구 · 푸르지오621동앞 · 아이파크708동앞 · 진관중고교.약수사앞 · 래미안909동앞 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 은평성모병원 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 진관중고교.약수사앞 · 아이파크714동앞 · 아이파크701동앞 · 푸르지오604동앞 · 푸르지오614동앞 · 삼천리골입구56사단북한산부대 · 입곡삼거리 · 백화사 · 흥국사 · 북한산성입구교차로 · 북한산성입구교차로 · 흥국사 · 백화사 · 삼천리골입구56사단북한산부대 · 푸르지오621동앞 · 아이파크708동앞 · 진관중고교.약수사앞 · 래미안909동앞 · 구파발역.롯데몰 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=704%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">705번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (22개 정류장) — 진관공영차고지 · 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=705%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">706번 <span class="meta">간선</span></p>
+<p class="desc"><b>은덕교.금암문화공원 → 은덕교.금암문화공원</b> (43개 정류장) — 은덕교.금암문화공원 · 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 진관동주민센터.은평우체국 · 동부센트레빌324동앞 · 동부센트레빌320동앞 · 신도초교.은평메디텍고등학교 · 신도중학교 · 폭포동.은평노인종합복지관 · 은평경찰서 · 연신초등학교 · 불광지구대 · 새장골유래비 · 연서시장 · 연신내역 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역 · 연서시장 · 종로약국 · 불광지구대 · 북한산대창센시티아파트 · 은평경찰서 · 폭포동 · 은평노인종합복지관.신도중학교 · 신도초교.은평메디텍고등학교 · 두산위브205동앞 · 두산위브253동앞 · 진관동주민센터.은평우체국 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞 · 은덕교.금암문화공원</p>
+<p class="links"><a href="https://map.kakao.com/?q=706%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">707번 <span class="meta">간선</span></p>
+<p class="desc"><b>서울경찰청86.87기동대.우남아파트 → 서울경찰청86.87기동대.우남아파트</b> (22개 정류장) — 서울경찰청86.87기동대.우남아파트 · 선정중고등학교 · 선진운수종점 · 구산사거리 · 구산동청년주택.디지털동행플라자 · 구산역2번출구.예일여고 · 하나은행역촌동지점 · 역촌역.역촌오거리 · 녹번초등학교 · 은평구청 · 녹번역 · 녹번역 · 은평구청 · 녹번초등학교 · 역촌역.역촌오거리 · 삼성타운 · 구산역1번출구.예일여고 · 구산동청년주택.디지털동행플라자 · 구산사거리 · 은평마을예술창작소 · 선정중고등학교 · 서울경찰청86.87기동대.우남아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=707%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">708번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (40개 정류장) — 진관공영차고지 · 은덕교.금암문화공원 · 진관중고교약수사입구 · 진관초교입구 · 푸르지오625동앞.관음사입구 · 푸르지오621동앞 · 아이파크708동앞 · 진관중고교.약수사앞 · 래미안909동앞 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 은평성모병원 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 진관중고교.약수사앞 · 아이파크714동앞 · 아이파크701동앞 · 푸르지오604동앞 · 푸르지오614동앞 · 푸르지오618동앞.관음사입구 · 진관초교관음사입구 · 진관중고교약수사입구 · 은덕교.금암문화공원 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=708%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">709번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (44개 정류장) — 진관공영차고지 · 은덕교.금암문화공원 · 진관중고교약수사입구 · 진관초교입구 · 푸르지오625동앞.관음사입구 · 삼천리골입구56사단북한산부대 · 입곡삼거리 · 하나고.삼천사.진관사입구 · 제각말5단지.은평뉴타운도서관 · 신도중학교 · 폭포동.은평노인종합복지관 · 은평경찰서 · 연신초등학교 · 불광지구대 · 새장골유래비 · 연서시장 · 연신내역 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역 · 연서시장 · 종로약국 · 불광지구대 · 북한산대창센시티아파트 · 은평경찰서 · 폭포동 · 은평노인종합복지관.신도중학교 · 기자촌11단지앞 · 제각말5단지.은평뉴타운도서관 · 하나고.삼천사.진관사입구 · 삼천리골입구56사단북한산부대 · 푸르지오618동앞.관음사입구 · 진관초교관음사입구 · 진관중고교약수사입구 · 은덕교.금암문화공원 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=709%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">720번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (41개 정류장) — 진관공영차고지 · 은평뉴타운10단지 · 구파발역.롯데몰 · 진관동주민센터.은평우체국 · 동부센트레빌324동앞 · 동부센트레빌320동앞 · 신도초교.은평메디텍고등학교 · 신도중학교 · 폭포동.은평노인종합복지관 · 은평경찰서 · 연신초등학교 · 불광지구대 · 새장골유래비 · 연서시장 · 연신내역 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역 · 연서시장 · 종로약국 · 불광지구대 · 북한산대창센시티아파트 · 은평경찰서 · 폭포동 · 은평노인종합복지관.신도중학교 · 신도초교.은평메디텍고등학교 · 두산위브205동앞 · 두산위브253동앞 · 진관동주민센터.은평우체국 · 구파발(가상) · 구파발역2번출구 · 은평뉴타운10단지 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=720%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">740번 <span class="meta">간선</span></p>
+<p class="desc"><b>수색교 → 수색교</b> (6개 정류장) — 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교</p>
+<p class="links"><a href="https://map.kakao.com/?q=740%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">741번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (22개 정류장) — 진관공영차고지 · 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=741%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">742번 <span class="meta">간선</span></p>
+<p class="desc"><b>선진운수종점 → 선진운수종점</b> (21개 정류장) — 선진운수종점 · 구산동주민센터 · 구산중학교.구산교회 · 시립서북병원세현교회앞 · 서울기독대학교입구 · 우남교통 · 신사동고개 · 신사동고개사거리 · 신사초등학교 · 응암오거리 · 대림시장 · 대림시장 · 응암오거리 · 신사초등학교 · 신사동고개사거리 · 신사동고개삼거리 · 서울기독대학교입구 · 시립서북병원세현교회앞 · 구산중학교.구산교회 · 구산동주민센터 · 선진운수종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=742%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">752번 <span class="meta">간선</span></p>
+<p class="desc"><b>선진운수종점 → 선진운수종점</b> (18개 정류장) — 선진운수종점 · 구산사거리 · 구산동청년주택.디지털동행플라자 · 구산역2번출구.예일여고 · 하나은행역촌동지점 · 역촌역.역촌오거리 · 녹번초등학교 · 은평구청 · 녹번역 · 녹번역 · 은평구청 · 녹번초등학교 · 역촌역.역촌오거리 · 삼성타운 · 구산역1번출구.예일여고 · 구산동청년주택.디지털동행플라자 · 구산사거리 · 선진운수종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=752%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">753번 <span class="meta">간선</span></p>
+<p class="desc"><b>구산동사거리 → 선진운수종점</b> (39개 정류장) — 구산동사거리 · 한솔아파트입구.선정중학교후문 · 갈현동미미아파트 · 선일여고입구 · 갈현동성당앞 · 갈현1동주민센터 · 갈현중앙시장 · 연신내역.로데오거리 · 은평연세병원 · 구산역4번출구 · 구산역3번출구.예일여고 · 역말사거리 · 역촌초등학교 · 응암역2번출구 · 응암역.신사오거리 · 신흥시장 · 새절역 · 와산교 · 연서중학교입구 · 증산역.증산동주민센터 · 증산종합시장.증산중학교입구 · 연서중학교입구 · 와산교 · 새절역.숭실고입구 · 신흥시장 · 응암역.신사오거리 · 역촌초등학교 · 역말사거리 · 구산역2번출구.예일여고 · 구산역1번출구 · 대조동주민센터 · 연신내역.로데오거리 · 갈현중앙시장 · 갈현동성당앞 · 선일여고입구 · 갈현동미미아파트 · 한솔아파트입구.선정중학교후문 · 구산동사거리 · 선진운수종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=753%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">760번 <span class="meta">간선</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (2개 정류장) — 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=760%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">761번 <span class="meta">간선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (32개 정류장) — 진관공영차고지 · 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.로데오거리 · 은평연세병원 · 구산역2번출구.예일여고 · 하나은행역촌동지점 · 역촌역.역촌오거리 · 서부경찰서후문 · 신진과학기술고등학교 · 응암시장 · 응암3동주민센터 · 대림시장 · 대림시장 · 응암3동주민센터 · 서서울농협본점 · 백련산SK뷰아이파크아파트 · 신진과학기술고등학교 · 서부경찰서후문 · 역촌역.역촌오거리 · 삼성타운 · 구산역1번출구.예일여고 · 구산역1번출구 · 대조동주민센터 · 연신내역.로데오거리 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=761%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">771번 <span class="meta">간선</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (2개 정류장) — 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=771%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">17파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (16개 정류장) — 은평뉴타운10단지 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 양광교회앞 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역.롯데몰 · 구파발역(미정차) · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=17파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">19양주번 <span class="meta">경기</span></p>
+<p class="desc"><b>래미안922동앞 → 롯데캐슬820동앞</b> (7개 정류장) — 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 진관동주민센터.은평우체국 · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=19양주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">30파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (17개 정류장) — 은평뉴타운10단지 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역4번출구 · 양광교회 · 대조불광시장삼거리(미정차) · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역.롯데몰 · 구파발역(미정차) · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=30파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">31파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (16개 정류장) — 은평뉴타운10단지 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 양광교회앞 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역.롯데몰 · 구파발역(미정차) · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=31파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6005번 <span class="meta">공항</span></p>
+<p class="desc"><b>수색교 → 수색교</b> (6개 정류장) — 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교</p>
+<p class="links"><a href="https://map.kakao.com/?q=6005%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6012번 <span class="meta">공항</span></p>
+<p class="desc"><b>구파발역.롯데몰 → 구파발역.롯데몰</b> (29개 정류장) — 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번전철역 · 은평구청 · 역촌역 · 응암역 · 새절역 · 증산역 · 새절역 · 응암역 · 역촌역 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역.롯데몰</p>
+<p class="links"><a href="https://map.kakao.com/?q=6012%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">65고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (8개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=65고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">66파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (8개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=66파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7011번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (3개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7011%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7016번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (3개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7016%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7017번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (27개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색동주민센터.은평문화원 · DMC파인시티자이 · 수색초등학교.DMC아트포레자이 · e편한세상수색에코포레 · 상신중학교앞 · 미성아파트앞 · 새마을금고앞 · 새절역.숭실고입구 · 응암오거리 · 은평문화예술정보학교 · 응암초등학교 · 응암초등학교 · 은평문화예술정보학교 · 응암오거리 · 새절역 · 새마을금고앞 · 미성아파트앞 · 상신중학교앞 · e편한세상수색에코포레 · 수색초등학교.DMC아트포레자이 · DMC파인시티자이 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7017%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7018번 <span class="meta">지선</span></p>
+<p class="desc"><b>연서중학교입구 → 와산교</b> (11개 정류장) — 연서중학교입구 · 와산교 · 새절역.숭실고입구 · 응암오거리 · 은평문화예술정보학교 · 응암초등학교 · 응암초등학교 · 은평문화예술정보학교 · 응암오거리 · 새절역 · 와산교</p>
+<p class="links"><a href="https://map.kakao.com/?q=7018%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7019번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (33개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 응암정보도서관 · 서울중앙교회앞 · 대림에코빌 · 응암정보도서관 · 충암고교앞.대주피오레아파트 · 응암초교.백련산힐스테이트3차 · 백련산힐스테이트2차 · 시립은평병원 · 응암2동주민센터 · 영락중학교입구 · 녹번센트레빌아파트 · 응암1동주민센터 · 은평구청 · 녹번역 · 녹번역 · 은평구청 · 응암1동주민센터 · 녹번센트레빌아파트 · 영락중학교입구 · 응암2동주민센터 · 시립은평병원 · 백련산힐스테이트4차 · 응암초교.백련산힐스테이트3차 · 충암고교앞.대주피오레아파트 · 응암정보도서관 · 서울중앙교회앞 · 대림에코빌 · 응암정보도서관 · 증산역.증산동주민센터 · 증산종합시장.증산중학교입구 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7019%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7021번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (23개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 연서중학교입구 · 와산교 · 새절역.숭실고입구 · 응암오거리 · 은평문화예술정보학교 · 응암초등학교 · 응암초등학교 · 은평문화예술정보학교 · 응암오거리 · 새절역 · 와산교 · 연서중학교입구 · 증산역.증산동주민센터 · 증산종합시장.증산중학교입구 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7021%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7022번 <span class="meta">지선</span></p>
+<p class="desc"><b>선진운수종점 → 선진운수종점</b> (34개 정류장) — 선진운수종점 · 구산동주민센터 · 구산중학교.구산교회 · 시립서북병원세현교회앞 · 서울기독대학교입구 · 우남교통 · 신사동고개삼거리 · 신사1동주민센터 · 응암역.신사오거리 · 이마트은평점 · 서부경찰서 · 해주드림빌APT · 역촌역.역촌오거리 · 대조시장앞 · 양광교회앞 · 불광역.불광1동주민센터 · 독박골.북한산래미안APT앞 · 구기터널입구 · 구기터널입구 · 독박골.북한산래미안APT · 불광역.불광1동주민센터 · 양광교회 · 대조시장 · 역촌오거리 · 역촌역1번출구 · 서부경찰서 · 이마트은평점 · 응암역.신사오거리 · 신사1동주민센터 · 서울기독대학교입구 · 시립서북병원세현교회앞 · 구산중학교.구산교회 · 구산동주민센터 · 선진운수종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=7022%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7025번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 은평권역공영차고지</b> (27개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 대림시장 · 응암3동주민센터 · 서서울농협본점 · 백련산SK뷰아이파크아파트 · 신진과학기술고등학교 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 신진과학기술고등학교 · 응암시장 · 응암3동주민센터 · 대림시장 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞 · 은평권역공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=7025%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">702A번 <span class="meta">간선</span></p>
+<p class="desc"><b>서울경찰청86.87기동대.우남아파트 → 서울경찰청86.87기동대.우남아파트</b> (31개 정류장) — 서울경찰청86.87기동대.우남아파트 · 수국사입구 · 선정중고등학교 · 선진운수종점 · 구산동주민센터 · 구산중학교.구산교회 · 시립서북병원세현교회앞 · 서울기독대학교입구 · 우남교통 · 신사동고개삼거리 · 신사1동주민센터 · 응암역.신사오거리 · 신진과학기술고교.이마트은평점 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 신진과학기술고교.이마트은평점 · 응암역.신사오거리 · 신사1동주민센터 · 서울기독대학교입구 · 시립서북병원세현교회앞 · 구산중학교.구산교회 · 구산동주민센터 · 은평마을예술창작소 · 선정중고등학교 · 서울경찰청86.87기동대.우남아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=702A%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">702B번 <span class="meta">간선</span></p>
+<p class="desc"><b>서울경찰청86.87기동대.우남아파트 → 서울경찰청86.87기동대.우남아파트</b> (31개 정류장) — 서울경찰청86.87기동대.우남아파트 · 수국사입구 · 선정중고등학교 · 선진운수종점 · 구산동주민센터 · 구산중학교.구산교회 · 시립서북병원세현교회앞 · 서울기독대학교입구 · 우남교통 · 신사동고개삼거리 · 신사1동주민센터 · 응암역.신사오거리 · 신진과학기술고교.이마트은평점 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 신진과학기술고교.이마트은평점 · 응암역.신사오거리 · 신사1동주민센터 · 서울기독대학교입구 · 시립서북병원세현교회앞 · 구산중학교.구산교회 · 구산동주민센터 · 은평마을예술창작소 · 선정중고등학교 · 서울경찰청86.87기동대.우남아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=702B%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7211번 <span class="meta">지선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (55개 정류장) — 진관공영차고지 · 은평뉴타운10단지 · 구파발역입구 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 진관중고교.약수사앞 · 아이파크714동앞 · 아이파크701동앞 · 푸르지오604동앞 · 푸르지오614동앞 · 삼천리골입구56사단북한산부대 · 입곡삼거리 · 하나고.삼천사.진관사입구 · 제각말5단지.은평뉴타운도서관 · 신도중학교 · 폭포동.은평노인종합복지관 · 은평경찰서 · 연신초등학교 · 불광지구대 · 새장골유래비 · 연서시장 · 연신내역 · 동명여고 · 불광역3.6호선 · 양광교회앞 · 불광역.불광1동주민센터 · 독박골.북한산래미안APT앞 · 구기터널입구 · 구기터널입구 · 독박골.북한산래미안APT · 불광역.불광1동주민센터 · 불광역1번출구 · 불광역3.6호선 · 동명여고 · 연신내역 · 연서시장 · 종로약국 · 불광지구대 · 북한산대창센시티아파트 · 은평경찰서 · 폭포동 · 은평노인종합복지관.신도중학교 · 기자촌11단지앞 · 제각말5단지.은평뉴타운도서관 · 하나고.삼천사.진관사입구 · 삼천리골입구56사단북한산부대 · 푸르지오621동앞 · 아이파크708동앞 · 진관중고교.약수사앞 · 래미안909동앞 · 구파발역.롯데몰 · 구파발역입구 · 은평뉴타운10단지 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=7211%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7212번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 은평권역공영차고지</b> (52개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역 · DMC파인시티자이 · 수색초등학교.DMC아트포레자이 · e편한세상수색에코포레 · 숭실고입구 · 현대아파트앞 · 신사사거리 · 신사동고개사거리 · 신사초등학교 · 신흥시장 · 응암역.신사오거리 · 신진과학기술고교.이마트은평점 · 본서부병원 · 녹번초등학교 · 역촌역.역촌오거리 · 대조시장앞 · 양광교회앞 · 불광역.불광1동주민센터 · 독박골.북한산래미안APT앞 · 구기터널입구 · 구기터널입구 · 독박골.북한산래미안APT · 불광역.불광1동주민센터 · 양광교회 · 대조시장 · 역촌오거리 · 녹번초등학교 · 응암지구대 · 본서부병원 · 신진과학기술고교.이마트은평점 · 응암역.신사오거리 · 신흥시장 · 신사초등학교 · 신사동고개사거리 · 신사사거리 · 현대아파트앞 · 은평터널앞 · e편한세상수색에코포레 · 수색초등학교.DMC아트포레자이 · DMC파인시티자이 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞 · 은평권역공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=7212%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">750A번 <span class="meta">간선</span></p>
+<p class="desc"><b>수색교 → 수색교</b> (6개 정류장) — 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교</p>
+<p class="links"><a href="https://map.kakao.com/?q=750A%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">750B번 <span class="meta">간선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (9개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=750B%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7611번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (23개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 연서중학교입구 · 와산교 · 새절역.숭실고입구 · 응암오거리 · 은평문화예술정보학교 · 응암초등학교 · 응암초등학교 · 은평문화예술정보학교 · 응암오거리 · 새절역 · 와산교 · 연서중학교입구 · 증산역.증산동주민센터 · 증산종합시장.증산중학교입구 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7611%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7613번 <span class="meta">지선</span></p>
+<p class="desc"><b>선진운수종점 → 구산동사거리</b> (38개 정류장) — 선진운수종점 · 구산동사거리 · 한솔아파트입구.선정중학교후문 · 갈현동미미아파트 · 선일여고입구 · 갈현동성당앞 · 갈현1동주민센터 · 갈현중앙시장 · 연신내역.로데오거리 · 은평연세병원 · 구산역2번출구.예일여고 · 하나은행역촌동지점 · 역촌역.역촌오거리 · 역촌역1번출구 · 서부경찰서 · 이마트은평점 · 응암역.신사오거리 · 신흥시장 · 응암오거리 · 대림시장 · 대림시장 · 응암오거리 · 신흥시장 · 응암역.신사오거리 · 이마트은평점 · 서부경찰서 · 해주드림빌APT · 역촌역.역촌오거리 · 삼성타운 · 구산역1번출구.예일여고 · 대조동주민센터 · 연신내역.로데오거리 · 갈현중앙시장 · 갈현동성당앞 · 선일여고입구 · 갈현동미미아파트 · 한솔아파트입구.선정중학교후문 · 구산동사거리</p>
+<p class="links"><a href="https://map.kakao.com/?q=7613%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7715번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 은평권역공영차고지</b> (41개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 디지털미디어시티역 · 수색역 · DMC파인시티자이 · 수색초등학교.DMC아트포레자이 · e편한세상수색에코포레 · 숭실고입구 · 현대아파트앞 · 신사사거리 · 신사동고개삼거리 · 서울기독대학교입구 · 시립서북병원 · 역촌동성당 · 역말사거리 · 구산역2번출구.예일여고 · 구산역1번출구 · 대조동주민센터 · 연신내역.로데오거리 · 연신내역 · 동명여고 · 동명여고후문 · 동명탕앞 · 호림아파트앞 · 구산역3번출구.예일여고 · 역말사거리 · 역촌동성당 · 시립서북병원 · 서울기독대학교입구 · 우남교통 · 신사동고개 · 신사사거리 · 현대아파트앞 · 은평터널앞 · e편한세상수색에코포레 · 수색초등학교.DMC아트포레자이 · DMC파인시티자이 · 수색역 · 디지털미디어시티역 · 덕은교.은평차고지앞 · 은평권역공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=7715%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7719번 <span class="meta">지선</span></p>
+<p class="desc"><b>응암정보도서관 → 대림시장</b> (26개 정류장) — 응암정보도서관 · 서울중앙교회앞 · 대림에코빌 · 응암정보도서관 · 대림시장 · 응암3동주민센터 · 서서울농협본점 · 백련산SK뷰아이파크아파트 · 신진과학기술고등학교 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 신진과학기술고등학교 · 응암시장 · 응암3동주민센터 · 응암정보도서관 · 서울중앙교회앞 · 대림에코빌 · 응암정보도서관 · 대림시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=7719%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7720번 <span class="meta">지선</span></p>
+<p class="desc"><b>선진운수종점 → 선진운수종점</b> (50개 정류장) — 선진운수종점 · 구산사거리 · 구산동청년주택.디지털동행플라자 · 구산역1번출구 · 대조동주민센터 · 연신내역.로데오거리 · 선일하이츠빌라 · 세명컴퓨터고등학교 · 은진초교입구.은뜨락도서관 · 은평구민체육센터앞 · 신도초중교입구.한국고전번역원 · 은평경찰서 · 연신초등학교.연신내성당 · 북한산대창센시티아파트 · 불광중학교 · 북한산한양수자인.불광삼익아파트 · 수리초등학교입구 · 불광1치안센터.독바위역 · 불광1동공동주차장앞 · 불광대호아파트 · 불광초등학교 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역9번출구.불광초등학교 · 불광롯데캐슬아파트 · 불광대호아파트 · 불광1동공동주차장앞 · 불광1치안센터.독바위역 · 수리초등학교입구 · 북한산한양수자인.불광삼익아파트 · 불광중학교 · 북한산대창센시티아파트 · 연신초등학교 · 은평경찰서 · 신도초중교입구.한국고전번역원 · 은평구민체육센터앞 · 은진초교입구.은뜨락도서관 · 박석고개 · 신한은행갈현지점 · 연신내역.로데오거리 · 은평연세병원 · 구산역4번출구 · 구산동청년주택.디지털동행플라자 · 구산사거리 · 선진운수종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=7720%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7722번 <span class="meta">지선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (48개 정류장) — 진관공영차고지 · 은덕교.금암문화공원 · 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 한일탕 · 갈현1동주민센터 · 갈현동성당앞 · 선일여고입구 · 갈현동미미아파트 · 한솔아파트입구.선정중학교후문 · 구산사거리 · 구산동청년주택.디지털동행플라자 · 구산역2번출구.예일여고 · 하나은행역촌동지점 · 역촌역.역촌오거리 · 서부경찰서후문 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 서부경찰서후문 · 역촌역.역촌오거리 · 삼성타운 · 구산역1번출구.예일여고 · 구산동청년주택.디지털동행플라자 · 구산사거리 · 한솔아파트입구.선정중학교후문 · 갈현동미미아파트 · 선일여고입구 · 갈현동성당앞 · 갈현1동주민센터 · 갈현노인복지센터 · 한일탕 · 박석고개.신도고등학교 · 은평성모병원 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞 · 은덕교.금암문화공원 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=7722%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7723번 <span class="meta">지선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (39개 정류장) — 진관공영차고지 · 은덕교.금암문화공원 · 진관중고교약수사입구 · 진관초교입구 · 푸르지오625동앞.관음사입구 · 삼천리골입구56사단북한산부대 · 입곡삼거리 · 하나고.삼천사.진관사입구 · 제각말5단지.은평뉴타운도서관 · 기자촌사거리 · 신도초교.은평메디텍고등학교 · 두산위브205동앞 · 두산위브253동앞 · 진관동주민센터.은평우체국 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 진관중고교.약수사앞 · 아이파크714동앞 · 아이파크701동앞 · 진관초교앞 · 생태공원앞.구립상림도서관 · 아이파크709동앞 · 진관중고교.약수사앞 · 래미안909동앞 · 구파발역.롯데몰 · 진관동주민센터.은평우체국 · 동부센트레빌324동앞 · 동부센트레빌320동앞 · 신도초교.은평메디텍고등학교 · 기자촌11단지앞 · 제각말5단지.은평뉴타운도서관 · 하나고.삼천사.진관사입구 · 삼천리골입구56사단북한산부대 · 푸르지오618동앞.관음사입구 · 진관초교관음사입구 · 진관중고교약수사입구 · 은덕교.금암문화공원 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=7723%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7726번 <span class="meta">지선</span></p>
+<p class="desc"><b>수색교 → 수색교</b> (6개 정류장) — 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교</p>
+<p class="links"><a href="https://map.kakao.com/?q=7726%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7727번 <span class="meta">지선</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (8개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7727%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7728번 <span class="meta">지선</span></p>
+<p class="desc"><b>덕산중학교.씨티아파트 → 덕산중학교.두산위브아파트</b> (14개 정류장) — 덕산중학교.씨티아파트 · 상신초등학교입구 · 신사동고개사거리 · 신사초등학교 · 새절역 · 와산교 · 연서중학교입구 · 증산역.증산동주민센터 · 증산종합시장.증산중학교입구 · 연서중학교입구 · 와산교 · 신사초등학교 · 신사동고개사거리 · 덕산중학교.두산위브아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=7728%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7730번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (28개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 연서중학교입구 · 와산교 · 새절역.숭실고입구 · 응암오거리 · 응암3동주민센터 · 서서울농협본점 · 백련산SK뷰아이파크아파트 · 신진과학기술고등학교 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 신진과학기술고등학교 · 응암시장 · 응암3동주민센터 · 응암오거리 · 새절역 · 와산교 · 연서중학교입구 · 증산역.증산동주민센터 · 증산종합시장.증산중학교입구 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7730%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7734번 <span class="meta">지선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (66개 정류장) — 진관공영차고지 · 은덕교.금암문화공원 · 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 은진초교입구.은뜨락도서관 · 은평구민체육센터앞 · 신도초중교입구.한국고전번역원 · 은평경찰서 · 연신초등학교.연신내성당 · 북한산대창센시티아파트 · 불광중학교 · 북한산한양수자인.불광삼익아파트 · 수리초등학교입구 · 불광1치안센터.독바위역 · 불광1동공동주차장앞 · 불광대호아파트 · 불광초등학교 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번전철역 · 녹번역 · 은평구청 · 응암1동주민센터 · 녹번센트레빌아파트 · 영락중학교입구 · 응암2동주민센터 · 시립은평병원 · 백련산힐스테이트4차 · 응암초교.백련산힐스테이트3차 · 충암고교앞.대주피오레아파트 · 충암고교앞.대주피오레아파트 · 응암초교.백련산힐스테이트3차 · 백련산힐스테이트2차 · 시립은평병원 · 응암2동주민센터 · 영락중학교입구 · 녹번센트레빌아파트 · 응암1동주민센터 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역9번출구.불광초등학교 · 불광롯데캐슬아파트 · 불광대호아파트 · 불광1동공동주차장앞 · 불광1치안센터.독바위역 · 수리초등학교입구 · 북한산한양수자인.불광삼익아파트 · 불광중학교 · 북한산대창센시티아파트 · 연신초등학교 · 은평경찰서 · 신도초중교입구.한국고전번역원 · 은평구민체육센터앞 · 은진초교입구.은뜨락도서관 · 은평성모병원 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞 · 은덕교.금암문화공원 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=7734%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7737번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (3개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7737%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7738번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (9개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7738%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7739번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 덕은교.은평차고지앞</b> (9개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7739%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">82고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (8개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=82고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8771번 <span class="meta">지선</span></p>
+<p class="desc"><b>구산중학교.구산교회 → 녹번역</b> (12개 정류장) — 구산중학교.구산교회 · 시립서북병원세현교회앞 · 서울기독대학교입구 · 우남교통 · 신사동고개삼거리 · 신사1동주민센터 · 응암역.신사오거리 · 신진과학기술고교.이마트은평점 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역</p>
+<p class="links"><a href="https://map.kakao.com/?q=8771%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8772번 <span class="meta">지선</span></p>
+<p class="desc"><b>진관공영차고지 → 진관공영차고지</b> (27개 정류장) — 진관공영차고지 · 은평뉴타운10단지 · 구파발역입구 · 구파발(가상) · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞 · 진관중고교약수사입구 · 진관초교입구 · 푸르지오625동앞.관음사입구 · 삼천리골입구56사단북한산부대 · 입곡삼거리 · 백화사 · 흥국사 · 북한산성입구교차로 · 북한산성입구교차로 · 흥국사 · 백화사 · 삼천리골입구56사단북한산부대 · 푸르지오618동앞.관음사입구 · 진관초교관음사입구 · 진관중고교약수사입구 · 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 은평뉴타운10단지 · 진관공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=8772%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8774번 <span class="meta">지선</span></p>
+<p class="desc"><b>선진운수종점 → 구산사거리</b> (48개 정류장) — 선진운수종점 · 구산사거리 · 구산동청년주택.디지털동행플라자 · 구산역1번출구 · 대조동주민센터 · 연신내역.로데오거리 · 갈현중앙시장 · 갈현동성당앞 · 선일여고입구 · 갈현동미미아파트 · 한솔아파트입구.선정중학교후문 · 구산동사거리 · 구산동주민센터 · 구산중학교.구산교회 · 시립서북병원세현교회앞 · 역촌동성당 · 역촌동주민센터 · 충북슈퍼앞 · 하나은행역촌동지점 · 역촌역.역촌오거리 · 서부경찰서후문 · 신진과학기술고등학교 · 응암시장 · 응암3동주민센터 · 은평문화예술정보학교 · 응암초등학교 · 응암초등학교 · 은평문화예술정보학교 · 응암오거리 · 신사초등학교 · 신사동고개사거리 · 신사동고개삼거리 · 서울기독대학교입구 · 시립서북병원세현교회앞 · 구산중학교.구산교회 · 구산동주민센터 · 구산동사거리 · 한솔아파트입구.선정중학교후문 · 갈현동미미아파트 · 선일여고입구 · 갈현동성당앞 · 갈현1동주민센터 · 갈현중앙시장 · 연신내역.로데오거리 · 은평연세병원 · 구산역4번출구 · 구산동청년주택.디지털동행플라자 · 구산사거리</p>
+<p class="links"><a href="https://map.kakao.com/?q=8774%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">9711번 <span class="meta">광역</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (2개 정류장) — 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=9711%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평02번 <span class="meta">마을</span></p>
+<p class="desc"><b>상신초교.두산.한신아파트 → 상신초교.두산.한신아파트</b> (36개 정류장) — 상신초교.두산.한신아파트 · 신사1동경로당 · 라이프씨티후문.광성교회 · 역촌센트레빌 · 천사원입구.서북병원 · GS편의점.제일영광교회 · 역촌노인복지관 · 역촌초등학교후문 · 우리들약국 · 풍림아그네스앞 · 역촌유치원입구 · 새생명약국앞 · 하나은행역촌지점 · 삼성아파트후문 · 동명탕 · 동명여고후문 · 대조동우체국 · 불광전철역 · 양광교회앞 · 대조시장 · 역촌오거리 · 역촌역.역촌오거리 · 하나은행역촌지점 · 새생명약국앞 · 역촌유치원입구 · 풍림아그네스앞 · 우리들약국 · 역촌초등학교후문 · 역촌노인복지관 · GS편의점.제일영광교회 · 천사원입구 · 경남아너스빌.서북병원 · 역촌센트레빌 · 라이프씨티아파트후문.광성교회 · 신사1동경로당 · 상신초교.두산.한신아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평02%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평04번 <span class="meta">마을</span></p>
+<p class="desc"><b>경향파크아파트 → 대동슈퍼</b> (25개 정류장) — 경향파크아파트 · 대동슈퍼 · 구산근린공원.GS편의점 · 구산마트 · 엔에스아파트 · 미주아트빌 · 구산역2번출구.예일여고 · 구산전철역 · 삼성아파트후문 · 동명탕 · 동명여고후문 · 대조동우체국 · 불광전철역 · 양광교회앞 · 대조시장 · 역촌오거리 · 역촌역.역촌오거리 · 삼성타운 · 구산역3번출구.예일여고 · 미주아트빌 · 엔에스아파트 · 구산마트 · 구산근린공원.GS편의점 · 은평마을 · 대동슈퍼</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평04%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평05번 <span class="meta">마을</span></p>
+<p class="desc"><b>힐스테이트302동앞 → 힐스테이트302동앞</b> (34개 정류장) — 힐스테이트302동앞 · 힐스테이트116동앞 · 서울연은초등학교 · 힐스테이트1단지정문앞 · 힐스테이트상가 · 시립은평병원.파크자이아파트 · 신비로마트 · 응암시장입구 · 서울정형외과 · 신진과학기술고등학교 · 금호아파트 · 서부경찰서후문 · 은평세무서음식문화거리 · 응암지구대 · 은평문화예술회관 · 현대아파트 · 삼거리 · 은평여성인력개발센터 · 서울혁신파크 · 녹번전철역 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 서강스카이빌 · 신진과학기술고등학교 · 벧엘블래스빌 · 응암시장입구 · 신비로마트 · 시립은평병원.파크자이아파트 · 힐스테이트2단지후문앞 · 서울연은초등학교 · 힐스테이트212동앞 · 힐스테이트302동앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평05%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평06번 <span class="meta">마을</span></p>
+<p class="desc"><b>불광동팀수양관 → 불광중학교</b> (20개 정류장) — 불광동팀수양관 · 불광중학교 · 금강골드 · 불광보건소 · 새장골유래비 · 연서시장 · 연신내역.물빛공원 · 갈현초교.로데오거리 · 미미아파트 · 선일여고.빅데이터고 · 대성중.고등학교 · 선일여고.빅데이터고 · 미미아파트 · 갈현초교.로데오거리 · 연신내역.물빛공원 · 연서시장 · 종로약국 · 불광보건소 · 금강골드 · 불광중학교</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평06%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평07번 <span class="meta">마을</span></p>
+<p class="desc"><b>삼성래미안아파트 → 행정연구원건너편</b> (14개 정류장) — 삼성래미안아파트 · 현대힐스테이트1차정문 · 현대힐스테이트1차후문 · 현대홈타운아파트 · 불광초등학교 · 불광전철역 · 양광교회앞 · 대조시장.NC백화점 · 불광역9번출구 · 현대홈타운아파트 · 현대힐스테이트1차후문 · 현대힐스테이트1차정문 · 삼성래미안아파트 · 행정연구원건너편</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평07%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평09번 <span class="meta">마을</span></p>
+<p class="desc"><b>대림e편한세상1단지 → 대림e편한세상1단지</b> (26개 정류장) — 대림e편한세상1단지 · 대림e편한세상2단지 · 현대아파트입구 · 임창빌라 · 온누리약국 · 구산동사거리 · 한솔아파트입구.선정중학교후문 · G캐슬아파트 · 길마어린이공원 · 길천사우나 · 대림모터스 · 연신내역.물빛공원 · 연서시장 · 청구성심병원 · 연신내역.물빛공원 · 아름다운교회 · 은평연세병원 · 길마어린이공원 · G캐슬아파트 · 한솔아파트입구 · 구산동사거리 · 온누리약국 · 임창빌라 · 현대아파트입구 · 대림e편한세상2단지 · 대림e편한세상1단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평09%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평10번 <span class="meta">마을</span></p>
+<p class="desc"><b>숭실고등학교 → 숭실고등학교입구</b> (19개 정류장) — 숭실고등학교 · 숭실고등학교입구 · 서신초교.내를건너서숲으로도서관 · 삼거리.명진아파트 · 안디옥교회.새절역 · 신사초등학교.새절역 · 신사동고개사거리 · 상신초등학교입구 · 행운슈퍼 · 상신초교후문.산새마을종점 · 행운슈퍼 · 상신초등학교입구 · 신사동고개사거리 · 신사초등학교 · 새절역 · 브라운스톤빌앞 · 삼거리.명진아파트 · 서신초교.내를건너서숲으로도서관 · 숭실고등학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평10%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">374파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (3개 정류장) — 은평뉴타운10단지 · 구파발역.롯데몰 · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=374파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">567파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (19개 정류장) — 은평뉴타운10단지 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역.롯데몰 · 구파발역(미정차) · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=567파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7013A번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 은평공영차고지(가상)</b> (4개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 덕은교.은평차고지앞 · 은평공영차고지(가상)</p>
+<p class="links"><a href="https://map.kakao.com/?q=7013A%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7013B번 <span class="meta">지선</span></p>
+<p class="desc"><b>은평공영차고지 → 은평공영차고지(가상)</b> (4개 정류장) — 은평공영차고지 · 덕은교.은평차고지앞 · 덕은교.은평차고지앞 · 은평공영차고지(가상)</p>
+<p class="links"><a href="https://map.kakao.com/?q=7013B%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">730고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>래미안922동앞 → 롯데캐슬820동앞</b> (12개 정류장) — 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 구파발역입구 · 은평뉴타운10단지 · 덕은교.은평차고지앞 · 덕은교.은평차고지앞 · 은평뉴타운10단지 · 구파발역입구 · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=730고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">790파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (20개 정류장) — 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=790파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">799파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (21개 정류장) — 은평뉴타운10단지 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역.롯데몰 · 구파발역(미정차) · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=799파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">고양064번 <span class="meta">경기</span></p>
+<p class="desc"><b>수색역앞 → 수색역앞</b> (5개 정류장) — 수색역앞 · 디지털미디어시티역 · 증산3교교차로(미정차) · 디지털미디어시티역 · 수색역앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=고양064%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1000고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>디지털미디어시티역 → 디지털미디어시티역</b> (3개 정류장) — 디지털미디어시티역 · 증산교교차로(미정차) · 디지털미디어시티역</p>
+<p class="links"><a href="https://map.kakao.com/?q=1000고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1200고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (5개 정류장) — 덕은교.은평차고지앞 · 디지털미디어시티역 · 증산교교차로(미정차) · 디지털미디어시티역 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=1200고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">19-1양주번 <span class="meta">경기</span></p>
+<p class="desc"><b>래미안922동앞 → 롯데캐슬820동앞</b> (7개 정류장) — 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 진관동주민센터.은평우체국 · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=19-1양주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1900고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>디지털미디어시티역 → 디지털미디어시티역</b> (3개 정류장) — 디지털미디어시티역 · 증산교교차로(미정차) · 디지털미디어시티역</p>
+<p class="links"><a href="https://map.kakao.com/?q=1900고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">3400파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>디지털미디어시티역 → 디지털미디어시티역</b> (2개 정류장) — 디지털미디어시티역 · 디지털미디어시티역</p>
+<p class="links"><a href="https://map.kakao.com/?q=3400파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">360의정부번 <span class="meta">경기</span></p>
+<p class="desc"><b>래미안922동앞 → 롯데캐슬820동앞</b> (19개 정류장) — 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역4번출구 · 양광교회 · 대조불광시장삼거리(미정차) · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=360의정부%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7111파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>디지털미디어시티역 → 디지털미디어시티역</b> (2개 정류장) — 디지털미디어시티역 · 디지털미디어시티역</p>
+<p class="links"><a href="https://map.kakao.com/?q=7111파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7200파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>디지털미디어시티역 → 디지털미디어시티역</b> (2개 정류장) — 디지털미디어시티역 · 디지털미디어시티역</p>
+<p class="links"><a href="https://map.kakao.com/?q=7200파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7602고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (2개 정류장) — 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=7602고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8773출근번 <span class="meta">지선</span></p>
+<p class="desc"><b>선진운수종점 → 선진운수종점</b> (48개 정류장) — 선진운수종점 · 구산동주민센터 · 구산중학교.구산교회 · 시립서북병원세현교회앞 · 서울기독대학교입구 · 우남교통 · 신사동고개삼거리 · 신사1동주민센터 · 응암역.신사오거리 · 신진과학기술고교.이마트은평점 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 은평구청 · 응암1동주민센터 · 녹번센트레빌아파트 · 영락중학교입구 · 응암2동주민센터 · 시립은평병원 · 백련산힐스테이트4차 · 응암초교.백련산힐스테이트3차 · 충암고교앞.대주피오레아파트 · 충암고교앞.대주피오레아파트 · 응암초교.백련산힐스테이트3차 · 백련산힐스테이트2차 · 시립은평병원 · 응암2동주민센터 · 영락중학교입구 · 녹번센트레빌아파트 · 응암1동주민센터 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 신진과학기술고교.이마트은평점 · 응암역.신사오거리 · 신사1동주민센터 · 서울기독대학교입구 · 시립서북병원세현교회앞 · 구산중학교.구산교회 · 구산동주민센터 · 선진운수종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=8773출근%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8773퇴근번 <span class="meta">지선</span></p>
+<p class="desc"><b>선진운수종점 → 선진운수종점</b> (48개 정류장) — 선진운수종점 · 구산동주민센터 · 구산중학교.구산교회 · 시립서북병원세현교회앞 · 서울기독대학교입구 · 우남교통 · 신사동고개삼거리 · 신사1동주민센터 · 응암역.신사오거리 · 신진과학기술고교.이마트은평점 · 본서부병원 · 응암지구대 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 은평구청 · 응암1동주민센터 · 녹번센트레빌아파트 · 영락중학교입구 · 응암2동주민센터 · 시립은평병원 · 백련산힐스테이트4차 · 응암초교.백련산힐스테이트3차 · 충암고교앞.대주피오레아파트 · 충암고교앞.대주피오레아파트 · 응암초교.백련산힐스테이트3차 · 백련산힐스테이트2차 · 시립은평병원 · 응암2동주민센터 · 영락중학교입구 · 녹번센트레빌아파트 · 응암1동주민센터 · 은평구청 · 녹번역 · 녹번동대림.JR아파트앞 · 녹번역 · 은평구청 · 응암지구대 · 본서부병원 · 신진과학기술고교.이마트은평점 · 응암역.신사오거리 · 신사1동주민센터 · 서울기독대학교입구 · 시립서북병원세현교회앞 · 구산중학교.구산교회 · 구산동주민센터 · 선진운수종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=8773퇴근%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">9709파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (20개 정류장) — 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=9709파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">9710파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (20개 정류장) — 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=9710파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">N999고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>구파발역.롯데몰 → 구파발역(미정차)</b> (2개 정류장) — 구파발역.롯데몰 · 구파발역(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=N999고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">고양022B번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (2개 정류장) — 덕은교.은평차고지앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=고양022B%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">고양075A번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (9개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 증산3교교차로(미정차) · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=고양075A%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">고양075B번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (9개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 증산3교교차로(미정차) · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=고양075B%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">고양077B번 <span class="meta">경기</span></p>
+<p class="desc"><b>입곡삼거리 → 삼천리골입구56사단북한산부대</b> (8개 정류장) — 입곡삼거리 · 백화사 · 흥국사 · 북한산성입구교차로 · 북한산성입구교차로 · 흥국사 · 백화사 · 삼천리골입구56사단북한산부대</p>
+<p class="links"><a href="https://map.kakao.com/?q=고양077B%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">새벽A741번 <span class="meta">간선</span></p>
+<p class="desc"><b>구파발역입구 → 구파발역입구</b> (8개 정류장) — 구파발역입구 · 연신내역.연서시장 · 불광역3.6호선 · 녹번역 · 녹번역 · 불광역3.6호선 · 연신내역.연서시장 · 구파발역입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=새벽A741%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">서울08출근번 <span class="meta">간선</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 디지털미디어시티역</b> (3개 정류장) — 덕은교.은평차고지앞 · 수색역앞 · 디지털미디어시티역</p>
+<p class="links"><a href="https://map.kakao.com/?q=서울08출근%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">서울08퇴근번 <span class="meta">간선</span></p>
+<p class="desc"><b>디지털미디어시티역 → 덕은교.은평차고지앞</b> (3개 정류장) — 디지털미디어시티역 · 수색역앞 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=서울08퇴근%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">양주15-1번 <span class="meta">경기</span></p>
+<p class="desc"><b>구파발역2번출구 → 구파발역.롯데몰</b> (6개 정류장) — 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞 · 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰</p>
+<p class="links"><a href="https://map.kakao.com/?q=양주15-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">양주37양주번 <span class="meta">경기</span></p>
+<p class="desc"><b>북한산성입구교차로 → 북한산성입구교차로</b> (34개 정류장) — 북한산성입구교차로 · 흥국사 · 백화사 · 삼천리골입구56사단북한산부대 · 푸르지오618동앞.관음사입구 · 진관초교관음사입구 · 진관중고교약수사입구 · 래미안922동앞 · 래미안909동앞 · 구파발역.롯데몰 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역4번출구 · 양광교회 · 대조불광시장삼거리(미정차) · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역2번출구 · 롯데캐슬823동앞 · 롯데캐슬820동앞 · 진관중고교약수사입구 · 진관초교입구 · 푸르지오625동앞.관음사입구 · 삼천리골입구56사단북한산부대 · 입곡삼거리 · 백화사 · 흥국사 · 북한산성입구교차로</p>
+<p class="links"><a href="https://map.kakao.com/?q=양주37양주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평03-1번 <span class="meta">마을</span></p>
+<p class="desc"><b>12번지건영아파트 → 12번지건영아파트</b> (22개 정류장) — 12번지건영아파트 · 미미슈퍼 · 충남슈퍼 · 신창슈퍼 · 대한슈퍼 · 한일탕 · 동아문구 · 갈현1동주민센터 · 갈현중앙시장 · 연신내역6번출구 · 청구성심병원후문 · 연갈현공판장후문 · 갈현1동주민센터 · 갈현노인복지센터 · 한일탕 · 6번지입구 · 금원빌라 · 영진빌라 · 일진빌라 · 미곡빌라 · 양지빌라 · 12번지건영아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평03-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평03-2번 <span class="meta">마을</span></p>
+<p class="desc"><b>은평성모병원 → 은평성모병원</b> (14개 정류장) — 은평성모병원 · 박석고개.신도고등학교 · 한일탕 · 동아문구 · 갈현1동주민센터 · 갈현중앙시장 · 연신내역6번출구 · 청구성심병원후문 · 연갈현공판장후문 · 갈현1동주민센터 · 갈현노인복지센터 · 한일탕 · 박석고개.신도고등학교 · 은평성모병원</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평03-2%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평08-1번 <span class="meta">마을</span></p>
+<p class="desc"><b>힐스테이트302동앞 → 힐스테이트302동앞</b> (23개 정류장) — 힐스테이트302동앞 · 힐스테이트116동앞 · 서울연은초등학교 · 힐스테이트1단지정문앞 · 힐스테이트상가 · 시립은평병원.파크자이아파트 · 신비로마트 · 응암시장입구 · 태평양약국 · 응암3동주민센터 · 국민은행 · 와산교 · 새절역.숭실고입구 · 응암오거리 · 응암3동주민센터 · 서서울농협본점 · 응암시장입구 · 신비로마트 · 시립은평병원.파크자이아파트 · 힐스테이트2단지후문앞 · 서울연은초등학교 · 힐스테이트212동앞 · 힐스테이트302동앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평08-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">은평08-2번 <span class="meta">마을</span></p>
+<p class="desc"><b>힐스테이트302동앞 → 힐스테이트302동앞</b> (26개 정류장) — 힐스테이트302동앞 · 힐스테이트116동앞 · 서울연은초등학교 · 힐스테이트1단지정문앞 · 힐스테이트상가 · 파크자이105동앞 · 백련산힐스테이트4차 · 서부중앙교회 · 응암초등학교 · 성암문구사거리 · 은평문화예술정보학교 · 국민은행 · 와산교 · 새절역.숭실고입구 · 응암오거리 · 응암감리교회대림시장앞 · 응암동성당 · 성암문구사거리 · 응암초등학교 · 백련산힐스테이트2차앞 · 백련산힐스테이트2차 · 백련산힐스테이트2차상가앞 · 힐스테이트2단지후문앞 · 서울연은초등학교 · 힐스테이트212동앞 · 힐스테이트302동앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=은평08-2%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">9709N파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (19개 정류장) — 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=9709N파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M7111파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>증산교교차로(미정차) → 증산교교차로(미정차)</b> (2개 정류장) — 증산교교차로(미정차) · 증산교교차로(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M7111파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M7119고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>증산교교차로(미정차) → 증산교교차로(미정차)</b> (2개 정류장) — 증산교교차로(미정차) · 증산교교차로(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M7119고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M7154파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>증산교교차로(미정차) → 증산교교차로(미정차)</b> (2개 정류장) — 증산교교차로(미정차) · 증산교교차로(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M7154파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">9710-1파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>은평뉴타운10단지 → 은평뉴타운10단지</b> (20개 정류장) — 은평뉴타운10단지 · 구파발역입구 · 박석고개.신도고등학교 · 세명컴퓨터고등학교 · 연신내역.연서시장 · 동명여고.천주교불광동성당 · 불광역3.6호선 · 불광역3호선.서울혁신파크 · 한전서대문은평.북한산푸르지오 · 녹번역 · 녹번역 · 한전서대문은평.북한산푸르지오 · 불광역3호선.서울혁신파크 · 불광역3.6호선 · 동명여고.천주교불광동성당 · 연신내역.연서시장 · 세명컴퓨터고등학교 · 박석고개.신도고등학교 · 구파발역입구 · 은평뉴타운10단지</p>
+<p class="links"><a href="https://map.kakao.com/?q=9710-1파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">고양075A(향동)번 <span class="meta">경기</span></p>
+<p class="desc"><b>덕은교.은평차고지앞 → 덕은교.은평차고지앞</b> (9개 정류장) — 덕은교.은평차고지앞 · 수색교 · 수색역앞 · 디지털미디어시티역 · 증산3교교차로(미정차) · 디지털미디어시티역 · 수색역앞 · 수색교 · 덕은교.은평차고지앞</p>
+<p class="links"><a href="https://map.kakao.com/?q=고양075A(향동)%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M7111(예약)파주번 <span class="meta">경기</span></p>
+<p class="desc"><b>증산교교차로(미정차) → 증산교교차로(미정차)</b> (2개 정류장) — 증산교교차로(미정차) · 증산교교차로(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M7111(예약)파주%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M7119(예약)고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>증산교교차로(미정차) → 증산교교차로(미정차)</b> (2개 정류장) — 증산교교차로(미정차) · 증산교교차로(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M7119(예약)고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/seoul-eunpyeong/">🏠 은평구 생활정보</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/seoul-eunpyeong/guide/dong/">🏘️ 동·읍·면별 11곳</a></li>
+</ul>
+<p class="fine">은평구 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
