@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>은평구 생활정보 | 병의원·약국·마트·놀이터 __NP__곳 · 축제·공연 __NE__건</title>
-<meta name="description" content="은평구 생활 정보를 한 장에. 병의원·약국 __NC__, 마트·편의·전통시장 __NM__, 운동·체육 __NF__, 놀이터·키즈카페 __NK__곳, 은평구청에서 차로 3시간 안 아이 나들이 __NJ__곳(__J1__·__J2__·__J3__), 축제·공연·전시 __NE__건, 12월 할인·이벤트 __ND__개 브랜드(__NS__개 지점), GTX-A 연신내역과 6012 공항버스, 서울 시내버스 노선까지 2026년 12월 13일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
+<title>은평구 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보 | 은평구생활정보</title>
+<meta name="description" content="은평구 심야약국·야간 약국 23곳, 일·공휴일도 여는 병원 151곳, 대형마트 휴무일, 아이 나들이 293곳을 한 장에. 병의원·약국 999곳, 마트·편의·전통시장 505곳, 운동·체육 460곳, 놀이터·키즈 130곳, 은평구청에서 차로 3시간 안 아이 나들이 293곳, 축제·공연·전시 9건, 12월 할인 61개 브랜드(429개 지점)를 2026년 12월 14일 기준 공개 자료로 정리했습니다.">
 <meta name="keywords" content="은평, 은평구, 연신내, 불광동, 응암동, 역촌동, 신사동, 증산동, 수색동, 진관동, 구산동, 갈현동, 대조동, 녹번동, 북한산, 북한산성, 진관사, 은평한옥마을, 은평역사한옥박물관, 삼각산금암미술관, 서울기록원, 불광천, 은평 병원, 야간병원, 소아과, 아이랑 갈만한곳, 마트 휴무일, 축제, 공연, 시내버스 노선, GTX-A, 공항버스 6012">
 <meta name="theme-color" content="#f5f6f2">
 <meta property="og:type" content="website">
-<meta property="og:title" content="은평구 — 버스·야간병원·아이랑 갈만한곳·축제·할인 한눈에">
-<meta property="og:description" content="은평구 병의원·약국·마트·놀이터, 북한산·진관사 나들이, 축제·공연·전시, GTX-A 연신내역과 6012 공항버스, 서울 시내버스 노선, 마트 할인까지 한 페이지에.">
+<meta property="og:title" content="은평구 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보 | 은평구생활정보">
+<meta property="og:description" content="은평구 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보. 은평구 병의원·약국·마트·놀이터, 북한산·진관사 나들이, 축제·공연·전시, GTX-A 연신내역과 6012 공항버스, 서울 시내버스 노선, 마트 할인까지 한 페이지에.">
 <meta property="og:url" content="https://seosan-info.github.io/seoul-eunpyeong/">
 <meta property="og:site_name" content="은평구 생활정보">
 <meta property="og:image" content="https://seosan-info.github.io/seoul-eunpyeong/og.jpg">
@@ -21,8 +21,8 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="canonical" href="https://seosan-info.github.io/seoul-eunpyeong/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="은평구 — 버스·야간병원·아이랑 갈만한곳·축제·할인 한눈에">
-<meta name="twitter:description" content="은평구 병의원·약국·마트·놀이터, 북한산·진관사 나들이, 축제·공연·전시, GTX-A 연신내역과 6012 공항버스, 서울 시내버스 노선, 마트 할인까지 한 페이지에.">
+<meta name="twitter:title" content="은평구 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보 | 은평구생활정보">
+<meta name="twitter:description" content="은평구 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보. 은평구 병의원·약국·마트·놀이터, 북한산·진관사 나들이, 축제·공연·전시, GTX-A 연신내역과 6012 공항버스, 서울 시내버스 노선, 마트 할인까지 한 페이지에.">
 <meta name="twitter:image" content="https://seosan-info.github.io/seoul-eunpyeong/og.jpg">
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -713,6 +713,7 @@ body.lock{overflow:hidden}
 .facts dd .hnote{display:block;margin-top:2px;font-size:11.5px;color:var(--muted2)}
 .desc{margin:11px 0 0;font-size:13.2px;line-height:1.66;color:var(--ink2);word-break:keep-all}
 .badges{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+.badges:empty{display:none}
 .badge{display:inline-flex;align-items:center;gap:4px;padding:3px 7px;border-radius:7px;background:#f2f4ef;color:var(--ink2);
   font-size:11.5px;font-weight:650;letter-spacing:-.01em}
 .badge svg{width:12px;height:12px}
@@ -1385,16 +1386,6 @@ body.lock{overflow:hidden}
   .dealdock .db-cta::after{animation:ctaSheen 2.8s ease-in-out infinite!important}
 }
 /* ── 인피드 특가 카드(리틀리) — 기존 .card 모양 그대로, 배지·테두리만 은은하게 ── */
-.card.infeed{border-color:#e9e6da;background:linear-gradient(180deg,#fffdf7 0%,var(--paper) 58%)}
-.card.infeed::before{opacity:.6;background:#dcae5a}
-.card.infeed .ico{background:#fbf1de;color:#a8781f;font-size:17px;line-height:1}
-.card.infeed .card-id h3{font-size:15.5px}
-.card.infeed .ifchip{background:#fbf1de;color:#96661c}
-.card.infeed .desc{margin-top:9px}
-.card.infeed .acts{padding-top:13px}
-.card.infeed .infeed-go{background:#fffaf0;border-color:#eadfc6;color:#8a5c12;font-weight:700;text-decoration:none}
-@media(hover:hover){.card.infeed .infeed-go:hover{background:#fdf4e3;border-color:#dfcda4;color:#7a4f0c}}
-.card.infeed .infeed-go:active{transform:translateY(1px)}
 
 /* ══ 검색줄 (즐겨찾기 별은 히어로 통합허브 줄 오른쪽으로 이동, 2026-12-10) ══ */
 .searchrow{display:flex;align-items:center;gap:8px}
@@ -1605,6 +1596,42 @@ footer .fupd{margin:0 0 7px;font-size:11.3px;line-height:1.5;color:var(--muted2)
 }
 :root{--dock-h:41px}
 </style>
+<!-- evfold v1 -->
+<style id="evfold-css">
+/* 내주변할인 — 기본은 메인 할인정보(제목·혜택·기간+토글)만 보이고, 누르면 설명·하단이 열린다 */
+.evlist li{cursor:pointer}
+.evlist li:not(.ev-open) .evd,.evlist li:not(.ev-open) .evfoot{display:none}
+.evlist li .evtg{display:inline-flex;align-items:center;gap:2px;margin-top:4px;margin-left:6px;padding:1px 7px;
+  border-radius:6px;background:#fff;border:1px solid var(--line2,#dfe5da);color:var(--ink2,#4a5347);
+  font-size:11.4px;font-weight:750;letter-spacing:-.01em;cursor:pointer;vertical-align:top;user-select:none}
+.evlist li .evtg:hover{border-color:var(--green-d,#1f6b3a)}
+.evlist li.ev-open .evtg{background:var(--green-s,#e8f3e6);border-color:var(--green-d,#1f6b3a);color:var(--green-d,#1f6b3a)}
+.evlist li .evtg:focus-visible{outline:2px solid var(--green-d,#1f6b3a);outline-offset:2px}
+.evlist .evhead{flex-wrap:nowrap}
+.evlist .evhead .hb{flex:0 0 auto}
+</style>
+<script id="evfold-js">
+(function(){
+  if (window.__evfold) return; window.__evfold = 1;
+  function flip(li, tg){
+    if (!li) return;
+    var open = !li.classList.contains('ev-open');
+    li.classList.toggle('ev-open', open);
+    if (tg){ tg.textContent = open ? '접기 ▴' : '자세히 ▾'; tg.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  }
+  document.addEventListener('click', function(ev){
+    var t = ev.target; if (!t || !t.closest) return;
+    var li = t.closest('.evlist li'); if (!li) return;
+    if (t.closest('a,button,input,select,textarea,label')) return;   /* 공식 안내 링크는 그대로 새 창 이동 */
+    flip(li, li.querySelector('.evtg'));
+  }, false);
+  document.addEventListener('keydown', function(ev){
+    var t = ev.target; if (!t || !t.classList || !t.classList.contains('evtg')) return;
+    if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    ev.preventDefault(); flip(t.closest('.evlist li'), t);
+  }, false);
+})();
+</script>
 <!-- NAVER Cloud Platform Maps API v3 (Dynamic Map · ncpKeyId) -->
 <script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=rsoqu5pd31"></script>
 </head>
@@ -1623,10 +1650,15 @@ footer .fupd{margin:0 0 7px;font-size:11.3px;line-height:1.5;color:var(--muted2)
     <div class="hero-card">
       <div class="hero-titlerow">
         <h1><span class="mark">은평 생활정보</span></h1>
-        <button class="install hero-install" id="installBtn" type="button" aria-label="홈 화면에 추가"><span class="hi-ic" aria-hidden="true">📲</span><span class="hi-tx">홈 화면 추가</span><span class="hi-st" aria-hidden="true">설치</span></button>
+        <div class="hero-acts">
+          <button class="install hero-install" id="installBtn" type="button" aria-label="홈 화면에 추가"><span class="hi-ic" aria-hidden="true">📲</span><span class="hi-tx">홈 화면 추가</span><span class="hi-st" aria-hidden="true">설치</span></button>
+          <button class="hero-share" id="heroShare" type="button" aria-label="공유하기" title="공유하기">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.2" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18.8" r="2.6"/><path d="M8.35 10.75 15.65 6.45"/><path d="M8.35 13.25l7.3 4.3"/></svg>
+            </button>
+        </div>
       </div>
       <div class="hero-hubrow">
-        <a class="hero-hub" href="/seoul/?me=1" data-hub-back="https://seosan-info.github.io/seoul/" aria-label="서울 통합생활정보로 이동">
+        <a class="hero-hub" href="/seoul/" data-hub-back="https://seosan-info.github.io/seoul/" aria-label="서울 통합생활정보로 이동">
           <span class="hb-ic" aria-hidden="true">🏠</span><span class="hb-tx">서울 통합생활정보</span><span class="hb-ar" aria-hidden="true">→</span>
         </a>
         <div class="favwrap">
@@ -1854,14 +1886,14 @@ footer .fupd{margin:0 0 7px;font-size:11.3px;line-height:1.5;color:var(--muted2)
 <script src="data-bus.js"></script>
 <script src="data-clinic.js"></script>
 <script>
-const ROUTE_NOS = ["6","33","50","51","52","53","55","57","60","S1","S2","100","101","103","200","210","220","231","240","241","250","3-1","300","310","311","315","330","331","332","333","340","341","342","350","351","357","370","375","380","382","390","395","810","811","누리1","누리2","누리3","누리4","반디1","반디2","반디3","반디4","100출","3100","33-1","3330","3500","4103","4500","8106","8109","9000","9003","9004","9007","9200","9300","9400","9407","9507","9607","9800","G8110","M4102","반디1-1","720-1A","9000-1","9000(예약)","G8110(예약)","M4102(예약)"];
+const ROUTE_NOS = ["270","470","571","700","701","703","704","705","706","707","708","709","720","740","741","742","752","753","760","761","771","17파주","19양주","30파주","31파주","6005","6012","65고양","66파주","7011","7016","7017","7018","7019","7021","7022","7025","702A","702B","7211","7212","750A","750B","7611","7613","7715","7719","7720","7722","7723","7726","7727","7728","7730","7734","7737","7738","7739","82고양","8771","8772","8774","9711","은평02","은평04","은평05","은평06","은평07","은평09","은평10","374파주","567파주","7013A","7013B","730고양","790파주","799파주","고양064","1000고양","1200고양","19-1양주","1900고양","3400파주","360의정부","7111파주","7200파주","7602고양","8773출근","8773퇴근","9709파주","9710파주","N999고양","고양022B","고양075A","고양075B","고양077B","새벽A741","서울08출근","서울08퇴근","양주15-1","양주37양주","은평03-1","은평03-2","은평08-1","은평08-2","9709N파주","M7111파주","M7119고양","M7154파주","9710-1파주","고양075A(향동)","M7111(예약)파주","M7119(예약)고양"];
 /* ── 은평공용버스터미널 출발 시외·고속·공항 (2026. 12. 1. 확인) ─────
    · 출발 시각은 은평공용버스터미널 공식 배차시간표와 버스타고·코버스 조회(2026. 12. 2. 기준)를
      대조해 정리한 참고값입니다. 요일·계절에 따라 달라질 수 있습니다.
      요금은 2026. 10. 1. 시외·고속 9% 인상 반영값(개통 안내 요금은 각 노선 note에 함께 적음).
    · 실제 좌석·등급·요금은 예매 페이지에서 날짜와 시간을 골라 확인합니다. */
 const TERM_INFO = {"name": "6012 공항버스 · GTX-A 연신내역", "addr": "구파발역(롯데몰)·연신내역·불광역·은평구청 — 서울 은평구 통일로 일대", "tel": "공항리무진 02-2664-9898", "date": "2026. 12. 13."};
-const TERM_ROUTES = [];
+const TERM_ROUTES = [{"id": "ep-air6012", "no": "6012", "dest": "구파발역 → 인천공항 (6012)", "kind": "공항", "srch": "6012 공항버스 구파발 연신내 불광 인천공항", "fare": "성인 17,000원", "dur": "구파발역에서 약 1시간 25분", "dirs": [{"d": "공항방면", "p": "구파발역(롯데몰) → 박석고개 → 연신내역 → 불광역 → 은평구청 → 응암역 → 상암 → 인천공항 T1·T2", "t": ["04:30", "05:10", "06:00", "07:00", "08:00", "09:10", "10:20", "11:30", "12:30", "13:30", "14:30", "15:30", "16:40", "17:50", "19:00", "20:00"]}, {"d": "인천공항 → 시내", "p": "인천공항 T1 출발 (T2는 20분 전 출발)", "t": ["07:14", "08:26", "09:34", "10:39", "11:44", "12:44", "13:46", "14:51", "15:54", "16:54", "17:59", "18:39", "19:24", "20:19", "21:09", "22:02", "22:59"]}], "note": "인천공항 T1 1층 6A-1, T2 지하 1층 30번 승차홈. 연신내역은 04:38, 불광역은 04:42, 은평구청은 04:37·04:50에 출발합니다. 예약 없이 교통카드로 탑니다.", "book": "airbus"}, {"id": "ep-gtx-a", "no": "GTX-A", "dest": "연신내역 → 서울역 (GTX-A)", "kind": "고속", "srch": "GTX-A 연신내 서울역 운정중앙 급행철도", "fare": "교통카드 운임 (GTX-A 요금)", "dur": "약 5분", "dirs": [{"d": "서울 방면", "p": "연신내 → 서울역 (평일·주말 첫차 05:46 · 막차 00:54)", "t": []}, {"d": "운정중앙 방면", "p": "연신내 → 대곡 → 킨텍스 → 운정중앙 (첫차 05:36 · 막차 00:44)", "t": []}], "note": "배차는 출퇴근 시간대 3~6분, 그 밖에는 6~10분입니다. 서울역에서 KTX·공항철도로 갈아탈 수 있습니다.", "book": "arex"}, {"id": "ep-ktx-seoul", "no": "KTX", "dest": "서울역 → 부산·광주송정·강릉 (KTX)", "kind": "고속", "srch": "KTX 서울역 부산 광주송정 목포 강릉", "fare": "노선별 상이", "dur": "연신내역에서 서울역까지 5분", "dirs": [{"d": "하행", "p": "서울역 → 부산(경부) / 광주송정·목포(호남) / 강릉·동해(강릉) / 전주·여수엑스포(전라)", "t": []}], "note": "은평구에는 KTX 역이 없습니다. 연신내역 GTX-A로 서울역까지 약 5분 걸립니다. 출발 시각은 코레일 예매에서 가는 날짜를 골라 확인하세요.", "book": "korail"}, {"id": "ep-intercity", "no": "시외", "dest": "시외버스 — 은평구에는 터미널이 없습니다", "kind": "시외", "srch": "시외버스 서울역 영등포 고양종합터미널", "fare": "", "dur": "", "dirs": [{"d": "이용 안내", "p": "서울서부시외버스터미널(대조동)은 2015년에 문을 닫았습니다. 시외버스는 서울역·영등포·고양종합터미널에서 타세요.", "t": []}], "note": "은평구에서 가장 가까운 시외버스 터미널은 서울역(연신내역 GTX-A 5분)과 고양종합터미널입니다. 노선과 시각은 버스타고에서 확인하세요.", "book": "bustago"}];
 const TERM_BOOK = {
   kobus: 'https://www.kobus.co.kr/mrs/rotinf.do',
   bustago: 'https://www.bustago.or.kr/newweb/kr/ticket/ticket.do',
@@ -1876,9 +1908,9 @@ const TERM_ST = { q:'', band:'all', kind:'all' };
 const termBandOf = t => { const h = parseInt(String(t).slice(0, 2), 10); return h < 12 ? 'am' : (h < 18 ? 'pm' : 'ev'); };
 const termBandLabel = k => (TERM_BANDS.filter(b => b[0] === k)[0] || ['', ''])[1];
 const termEsc = s => String(s == null ? '' : s).replace(/[&<>"]/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[m]));
-const BUS = {"city":[{"no":"6","dest":"상대원차고지 → 남한산성공원입구.양지파출소","first":"05:30","last":"22:40","times":[],"note":""},{"no":"33","dest":"사기막골 → 율동공원","first":"04:20","last":"22:00","times":[],"note":""},{"no":"50","dest":"차고지대기(미정차) → 복정역환승센터1번승강장","first":"05:00","last":"22:30","times":[],"note":""},{"no":"51","dest":"사기막골 → 서울대병원","first":"04:20","last":"22:00","times":[],"note":""},{"no":"52","dest":"은평동대형주차장 → 남한산성도립공원","first":"05:00","last":"22:00","times":[],"note":""},{"no":"53","dest":"남위례역 → 남문터널","first":"","last":"","times":[],"note":""},{"no":"55","dest":"(임시)금토동삼거리 → 남위례역수자인센트럴.엘리프남위례역에듀포레","first":"04:00","last":"22:10","times":[],"note":""},{"no":"57","dest":"선경아파트 → 세곡동사거리","first":"05:00","last":"22:30","times":[],"note":""},{"no":"60","dest":"차고지대기(미정차) → 복정역환승센터1번승강장","first":"05:00","last":"22:00","times":[],"note":""},{"no":"S1","dest":"모란역2.3번출구 → 남한산성입구역.법원공소청","first":"06:40","last":"09:00","times":[],"note":""},{"no":"S2","dest":"모란역5번출구 → 벤처타운(서문)","first":"06:20","last":"09:25","times":[],"note":""},{"no":"100","dest":"사기막골 → 가락시장.가락시장역","first":"05:10","last":"19:00","times":[],"note":""},{"no":"101","dest":"오리역 → 수서역5번출구","first":"05:00","last":"22:10","times":[],"note":""},{"no":"103","dest":"도촌9단지후문 → 사당역(중)","first":"05:00","last":"21:50","times":[],"note":""},{"no":"200","dest":"도촌동행정복지센터 → 거여역5번출구","first":"05:00","last":"22:00","times":[],"note":""},{"no":"210","dest":"복정고.남위례역아테라 → 위례119안전센터.위례포레스트부영","first":"05:00","last":"22:00","times":[],"note":""},{"no":"220","dest":"영원무역 → 한국학중앙연구원","first":"04:30","last":"22:20","times":[],"note":""},{"no":"231","dest":"(임시)금토동삼거리 → 복정역환승센터1번승강장","first":"04:50","last":"22:20","times":[],"note":""},{"no":"240","dest":"도촌동행정복지센터 → 남한산성공원입구","first":"05:00","last":"23:00","times":[],"note":""},{"no":"241","dest":"선경아파트 → 복정고.남위례역아테라","first":"05:00","last":"22:30","times":[],"note":""},{"no":"250","dest":"도촌동행정복지센터 → 궁내동.궁안마을","first":"04:55","last":"22:30","times":[],"note":""},{"no":"3-1","dest":"광주터미널 → 사기막골","first":"04:50","last":"23:00","times":[],"note":""},{"no":"300","dest":"오리역 → 은대미","first":"04:50","last":"23:30","times":[],"note":""},{"no":"310","dest":"오리역 → (임시)금토동삼거리","first":"05:00","last":"22:30","times":[],"note":""},{"no":"311","dest":"사송동.종점 → 위례31단지","first":"05:00","last":"22:40","times":[],"note":""},{"no":"315","dest":"(임시)금토동삼거리 → 복정역환승센터1번승강장","first":"04:50","last":"22:20","times":[],"note":""},{"no":"330","dest":"산성동 → 운중초등학교","first":"04:30","last":"22:20","times":[],"note":""},{"no":"331","dest":"은평동대형주차장 → 고속철도수서역","first":"04:50","last":"22:20","times":[],"note":""},{"no":"332","dest":"(임시)금토동삼거리 → 남위례역수자인센트럴.엘리프남위례역에듀포레","first":"04:30","last":"22:30","times":[],"note":""},{"no":"333","dest":"자동차검사소.산성아파트 → 안양역","first":"04:50","last":"23:20","times":[],"note":""},{"no":"340","dest":"판교대장로동측 → 영원무역","first":"04:30","last":"22:10","times":[],"note":""},{"no":"341","dest":"운중동먹거리촌 → 청계산입구역","first":"04:30","last":"22:30","times":[],"note":""},{"no":"342","dest":"영원무역 → 청계산옛골","first":"05:00","last":"22:00","times":[],"note":""},{"no":"350","dest":"상대원차고지 → 한국학중앙연구원","first":"05:00","last":"22:30","times":[],"note":""},{"no":"351","dest":"구미동차고지앞 → (임시)금토동삼거리","first":"05:00","last":"22:30","times":[],"note":""},{"no":"357","dest":"상대원차고지 → 삼부아파트","first":"05:00","last":"22:30","times":[],"note":""},{"no":"370","dest":"고등마을아파트 → 백현동종점","first":"05:00","last":"22:30","times":[],"note":""},{"no":"375","dest":"사송동종점 → 운중고등학교","first":"05:00","last":"22:50","times":[],"note":""},{"no":"380","dest":"동분당더퍼스트정문 → 판교대장초·중학교","first":"04:40","last":"22:10","times":[],"note":""},{"no":"382","dest":"은평동대형주차장 → (임시)금토동삼거리","first":"05:00","last":"22:00","times":[],"note":""},{"no":"390","dest":"사송동.종점 → 초당역","first":"05:20","last":"23:00","times":[],"note":""},{"no":"395","dest":"구미동차고지앞 → 은평역.보평중고등학교","first":"05:00","last":"23:10","times":[],"note":""},{"no":"810","dest":"그린빌리지 → 수진역.성호시장.성일중고입구","first":"05:00","last":"23:00","times":[],"note":""},{"no":"811","dest":"도촌9단지후문 → 수진역.성호시장.성일중고입구","first":"06:00","last":"23:00","times":[],"note":""},{"no":"누리1","dest":"은평구장례문화사업소 → 쇳골마을.궁내동톨게이트","first":"05:30","last":"22:30","times":[],"note":""},{"no":"누리2","dest":"사송동종점 → 국군수도병원","first":"06:30","last":"22:15","times":[],"note":""},{"no":"누리3","dest":"차고지출발(미정차) → 럭키타운","first":"05:00","last":"22:00","times":[],"note":""},{"no":"누리4","dest":"사송동.종점 → 동원동","first":"05:00","last":"22:00","times":[],"note":""},{"no":"반디1","dest":"오리역 → 복정역환승센터1번승강장","first":"01:40","last":"03:40","times":[],"note":""},{"no":"반디2","dest":"오리역 → 남한산성공원입구.양지파출소","first":"23:20","last":"04:00","times":[],"note":""},{"no":"반디3","dest":"모란역2.3번출구 → 사기막골","first":"23:00","last":"05:00","times":[],"note":""},{"no":"반디4","dest":"오리역 → 서현역.AK플라자","first":"23:20","last":"04:00","times":[],"note":""},{"no":"100출","dest":"산성역.포레스티아동문 → 남위례역.창곡교차로","first":"03:10","last":"03:10","times":[],"note":""},{"no":"3100","dest":"(임시)금토동삼거리 → 우림아파트","first":"05:00","last":"23:00","times":[],"note":""},{"no":"33-1","dest":"산성동 → 청구아파트","first":"04:10","last":"22:00","times":[],"note":""},{"no":"3330","dest":"도촌동9단지앞 → 안양역","first":"04:50","last":"23:30","times":[],"note":""},{"no":"3500","dest":"구미동차고지(미정차) → 케피코경기외국어고등학교","first":"04:50","last":"23:20","times":[],"note":""},{"no":"4103","dest":"판교대장로동측 → 서울역버스환승센터(5번승강장)(중)","first":"05:00","last":"23:00","times":[],"note":""},{"no":"4500","dest":"사송동종점 → 수원버스터미널","first":"04:40","last":"22:30","times":[],"note":""},{"no":"8106","dest":"구미동차고지(미정차) → 상동역1번출구.부천터미널소풍","first":"05:10","last":"23:10","times":[],"note":""},{"no":"8109","dest":"구미동차고지(미정차) → 대화역","first":"05:00","last":"23:30","times":[],"note":""},{"no":"9000","dest":"구미동차고지(미정차) → 서울역버스환승센터(5번승강장)(중)","first":"04:50","last":"","times":[],"note":""},{"no":"9003","dest":"운중동먹거리촌 → 서울역버스환승센터(5번승강장)(중)","first":"05:00","last":"23:10","times":[],"note":""},{"no":"9004","dest":"운중동먹거리촌 → 강남역5번출구","first":"05:00","last":"23:20","times":[],"note":""},{"no":"9007","dest":"운중동먹거리촌 → 서울역버스환승센터(5번승강장)(중)","first":"05:00","last":"22:50","times":[],"note":""},{"no":"9200","dest":"위례중학교.위례센트로엘 → 서울역버스환승센터(5번승강장)(중)","first":"05:00","last":"22:30","times":[],"note":""},{"no":"9300","dest":"도촌동9단지앞 → 서울역버스환승센터(5번승강장)(중)","first":"05:00","last":"23:00","times":[],"note":""},{"no":"9400","dest":"자동차검사소.산성아파트 → 지하철2호선강남역(중)","first":"05:30","last":"21:30","times":[],"note":""},{"no":"9407","dest":"구미동차고지앞 → ST송은빌딩","first":"04:50","last":"23:00","times":[],"note":""},{"no":"9507","dest":"판교대장로동측 → 청담초등학교앞","first":"04:40","last":"22:30","times":[],"note":""},{"no":"9607","dest":"성우스타우스 → 청담초등학교앞","first":"04:50","last":"22:20","times":[],"note":""},{"no":"9800","dest":"영원무역 → 지하철2호선강남역(중)","first":"05:50","last":"22:00","times":[],"note":""},{"no":"G8110","dest":"오리역 → 국가인권위.안중근활동터(중)","first":"05:00","last":"23:00","times":[],"note":""},{"no":"M4102","dest":"구미동차고지(미정차) → 숭례문","first":"04:40","last":"23:00","times":[],"note":""},{"no":"반디1-1","dest":"오리역 → 위례중앙중학교","first":"23:00","last":"01:00","times":[],"note":""},{"no":"720-1A","dest":"오리역 → 남한산성공원입구.양지파출소","first":"05:00","last":"23:00","times":[],"note":""},{"no":"9000-1","dest":"단국대학교.죽전야외음악당.성현마을2단지 → 서울역버스환승센터(5번승강장)(중)","first":"06:40","last":"07:20","times":[],"note":""},{"no":"9000(예약)","dest":"구미동차고지(미정차) → 서울역버스환승센터(5번승강장)(중)","first":"06:37","last":"07:14","times":[],"note":""},{"no":"G8110(예약)","dest":"오리역 → 국가인권위.안중근활동터(중)","first":"06:40","last":"08:00","times":[],"note":""},{"no":"M4102(예약)","dest":"구미동차고지(미정차) → 숭례문","first":"06:10","last":"08:20","times":[],"note":""}]};
-const B_NOTE_CITY = "국토교통부 TAGO(2026-12-12)에 등록된 은평구 시내버스 노선 34개 정보와 서울시 버스정보 공개자료의 노선별 정류장 순서·좌표를 교차했습니다. 첫차·막차는 기점 출발 시각이고, 정류장별 도착 시각은 은평구 버스정보와 네이버지도에서 확인할 수 있습니다.";
-const B_SRC_CITY = "국토교통부 TAGO 버스운행정보(도시코드 31080) · 서울시 버스정보 공개자료(정류장 순서·좌표) · 2026-12-12";
+const BUS = {"city":[{"no":"270","dest":"상암차고지 → 망우리(양원역)","first":"04:00","last":"22:20","times":[],"type":"간선","note":""},{"no":"470","dest":"상암차고지 → 안골마을","first":"04:00","last":"22:30","times":[],"type":"간선","note":""},{"no":"571","dest":"가산동 → 진관공영차고지","first":"04:20","last":"22:30","times":[],"type":"간선","note":""},{"no":"700","dest":"대화동 → 숭례문","first":"04:30","last":"","times":[],"type":"간선","note":""},{"no":"701","dest":"진관차고지 → 종로2가","first":"04:00","last":"23:00","times":[],"type":"간선","note":""},{"no":"703","dest":"탄현역 → 숭례문","first":"04:30","last":"22:30","times":[],"type":"간선","note":""},{"no":"704","dest":"진관차고지 → 서울역환승센터","first":"04:00","last":"22:30","times":[],"type":"간선","note":""},{"no":"705","dest":"진관공영차고지 → 롯데백화점","first":"03:50","last":"23:00","times":[],"type":"간선","note":""},{"no":"706","dest":"진관공영차고지 → 서소문","first":"04:00","last":"23:00","times":[],"type":"간선","note":""},{"no":"707","dest":"고양시가좌동 → 롯데백화점","first":"04:00","last":"22:50","times":[],"type":"간선","note":""},{"no":"708","dest":"진관차고지 → 서울역","first":"04:30","last":"23:20","times":[],"type":"간선","note":""},{"no":"709","dest":"진관공영차고지 → 서울역버스환승센터","first":"04:30","last":"23:00","times":[],"type":"간선","note":""},{"no":"720","dest":"진관공영차고지 → 답십리","first":"04:00","last":"23:10","times":[],"type":"간선","note":""},{"no":"740","dest":"덕은동 → 삼성역","first":"04:00","last":"22:40","times":[],"type":"간선","note":""},{"no":"741","dest":"진관차고지 → 세곡동사거리","first":"04:00","last":"22:50","times":[],"type":"간선","note":""},{"no":"742","dest":"구산동 → 교대역","first":"04:00","last":"22:10","times":[],"type":"간선","note":""},{"no":"752","dest":"구산동 → 노량진","first":"04:00","last":"22:20","times":[],"type":"간선","note":""},{"no":"753","dest":"구산동 → 상도동","first":"04:10","last":"22:20","times":[],"type":"간선","note":""},{"no":"760","dest":"대화동 → 영등포소방서타임스퀘어","first":"04:30","last":"23:00","times":[],"type":"간선","note":""},{"no":"761","dest":"진관공영차고지 → 영등포역","first":"04:00","last":"23:20","times":[],"type":"간선","note":""},{"no":"771","dest":"대화동종점 → 디지털미디어시티역","first":"04:10","last":"23:30","times":[],"type":"간선","note":""},{"no":"17파주","dest":"서영대학교 → 양광교회앞","first":"","last":"","times":[],"type":"경기","note":""},{"no":"19양주","dest":"장흥자연휴양림 → 구파발역 롯데몰","first":"","last":"","times":[],"type":"경기","note":""},{"no":"30파주","dest":"적성차고지 → 양광교회","first":"","last":"","times":[],"type":"경기","note":""},{"no":"31파주","dest":"신산3리 → 양광교회앞","first":"","last":"","times":[],"type":"경기","note":""},{"no":"6005","dest":"인천공항 → 서울시청(서울신문사)","first":"04:30","last":"22:35","times":[],"type":"공항","note":""},{"no":"6012","dest":"구파발역 → 인천공항","first":"04:30","last":"20:00","times":[],"type":"공항","note":""},{"no":"65고양","dest":"교하차고지 → 현대백화점","first":"04:40","last":"22:20","times":[],"type":"경기","note":""},{"no":"66파주","dest":"교하차고지 → 모래내시장 가좌역","first":"","last":"","times":[],"type":"경기","note":""},{"no":"7011","dest":"은평차고지 → 중구청","first":"04:30","last":"23:10","times":[],"type":"지선","note":""},{"no":"7016","dest":"은평차고지 → 상명대","first":"04:30","last":"22:30","times":[],"type":"지선","note":""},{"no":"7017","dest":"은평차고지 → 롯데백화점","first":"04:30","last":"23:00","times":[],"type":"지선","note":""},{"no":"7018","dest":"북가좌동 → 무교동","first":"04:15","last":"23:00","times":[],"type":"지선","note":""},{"no":"7019","dest":"은평차고지 → 서소문","first":"04:30","last":"22:55","times":[],"type":"지선","note":""},{"no":"7021","dest":"은평차고지 → 을지로입구","first":"04:30","last":"23:00","times":[],"type":"지선","note":""},{"no":"7022","dest":"구산동 → 서울역","first":"04:30","last":"23:10","times":[],"type":"지선","note":""},{"no":"7025","dest":"은평차고지 → 종로6가","first":"04:10","last":"23:20","times":[],"type":"지선","note":""},{"no":"702A","dest":"원당 → 종로1가","first":"03:40","last":"22:10","times":[],"type":"간선","note":""},{"no":"702B","dest":"원당 → 종로1가","first":"04:05","last":"22:35","times":[],"type":"간선","note":""},{"no":"7211","dest":"진관공영차고지 → 신설동","first":"04:10","last":"23:00","times":[],"type":"지선","note":""},{"no":"7212","dest":"은평차고지 → 극동그린아파트앞","first":"04:00","last":"22:10","times":[],"type":"지선","note":""},{"no":"750A","dest":"덕은동종점 → 서울대학교","first":"04:00","last":"21:35","times":[],"type":"간선","note":""},{"no":"750B","dest":"은평차고지 → 서울대","first":"04:00","last":"23:10","times":[],"type":"간선","note":""},{"no":"7611","dest":"은평차고지 → 여의도","first":"04:10","last":"22:40","times":[],"type":"지선","note":""},{"no":"7613","dest":"구산동 → 여의도","first":"04:30","last":"23:00","times":[],"type":"지선","note":""},{"no":"7715","dest":"은평차고지 → 연신내역","first":"04:30","last":"23:30","times":[],"type":"지선","note":""},{"no":"7719","dest":"북가좌동 → 녹번역","first":"04:20","last":"23:00","times":[],"type":"지선","note":""},{"no":"7720","dest":"구산동 → 신촌","first":"04:30","last":"23:10","times":[],"type":"지선","note":""},{"no":"7722","dest":"진관공영차고지 → 녹번역","first":"04:30","last":"23:50","times":[],"type":"지선","note":""},{"no":"7723","dest":"진관공영차고지 → 구파발역","first":"04:30","last":"","times":[],"type":"지선","note":""},{"no":"7726","dest":"덕은동종점 → 모래내삼거리","first":"05:00","last":"","times":[],"type":"지선","note":""},{"no":"7727","dest":"설문동 → 신촌","first":"04:30","last":"22:50","times":[],"type":"지선","note":""},{"no":"7728","dest":"대화동 → 신촌","first":"04:00","last":"22:10","times":[],"type":"지선","note":""},{"no":"7730","dest":"은평차고지 → 이북오도청","first":"04:30","last":"23:00","times":[],"type":"지선","note":""},{"no":"7734","dest":"진관공영차고지 → 홍대입구역","first":"04:00","last":"23:00","times":[],"type":"지선","note":""},{"no":"7737","dest":"은평공영차고지 → 파크빌아파트","first":"05:05","last":"23:10","times":[],"type":"지선","note":""},{"no":"7738","dest":"은평공영차고지 → 홍제역","first":"05:00","last":"23:20","times":[],"type":"지선","note":""},{"no":"7739","dest":"은평공영차고지 → 서교가든","first":"05:00","last":"23:20","times":[],"type":"지선","note":""},{"no":"82고양","dest":"명성운수종점 → 신촌오거리 현대백화점","first":"","last":"","times":[],"type":"경기","note":""},{"no":"8771","dest":"구산중 구산교회 → 녹번역","first":"07:00","last":"09:00","times":[],"type":"지선","note":""},{"no":"8772","dest":"진관공영차고지 → 북한산성입구","first":"00:00","last":"00:00","times":[],"type":"지선","note":""},{"no":"8774","dest":"구산동 → 서대문구청","first":"04:30","last":"23:00","times":[],"type":"지선","note":""},{"no":"9711","dest":"일산동부경찰서 → 양재역","first":"04:50","last":"23:30","times":[],"type":"광역","note":""},{"no":"은평02","dest":"두산 한신아파트 → 불광역","first":"05:00","last":"23:30","times":[],"type":"마을","note":""},{"no":"은평04","dest":"경향파크아파트 → 불광역","first":"05:00","last":"23:30","times":[],"type":"마을","note":""},{"no":"은평05","dest":"힐스테이트아파트 → 녹번역","first":"06:00","last":"23:25","times":[],"type":"마을","note":""},{"no":"은평06","dest":"불광동수양관 → 대성중 고등학교","first":"06:00","last":"23:50","times":[],"type":"마을","note":""},{"no":"은평07","dest":"삼성래미안아파트 → 불광역","first":"06:00","last":"23:55","times":[],"type":"마을","note":""},{"no":"은평09","dest":"대림e편한세상APT → 청구성심병원","first":"06:00","last":"23:45","times":[],"type":"마을","note":""},{"no":"은평10","dest":"숭실고등학교 → 보람슈퍼","first":"06:00","last":"23:30","times":[],"type":"마을","note":""},{"no":"374파주","dest":"파주5리 → 구파발역 롯데몰","first":"04:40","last":"23:20","times":[],"type":"경기","note":""},{"no":"567파주","dest":"장터고개 맥금동영업소 → 한전서대문은평 북한산푸르지오","first":"","last":"","times":[],"type":"경기","note":""},{"no":"7013A","dest":"은평차고지 → 남대문시장","first":"04:30","last":"23:00","times":[],"type":"지선","note":""},{"no":"7013B","dest":"은평차고지 → 남대문시장","first":"04:45","last":"23:10","times":[],"type":"지선","note":""},{"no":"730고양","dest":"730번기점대기(경유) → 디지털미디어시티역2번출구","first":"05:00","last":"23:00","times":[],"type":"경기","note":""},{"no":"790파주","dest":"고양동종점 → 숭례문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"799파주","dest":"차고지대기(경유) → 광화문역6번출구 광화문빌딩","first":"","last":"","times":[],"type":"경기","note":""},{"no":"고양064","dest":"마을회관 → 디지털미디어시티역","first":"","last":"","times":[],"type":"경기","note":""},{"no":"1000고양","dest":"대화동 → 숭례문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"1200고양","dest":"고양공영차고지 → 숭례문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"19-1양주","dest":"장흥자연휴양림 → 구파발역 롯데몰","first":"","last":"","times":[],"type":"경기","note":""},{"no":"1900고양","dest":"고양공영차고지 → 숭례문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"3400파주","dest":"가람마을5단지 → 공덕역1번출구","first":"05:00","last":"22:30","times":[],"type":"경기","note":""},{"no":"360의정부","dest":"금오중학교 → 불광역4번출구","first":"","last":"","times":[],"type":"경기","note":""},{"no":"7111파주","dest":"해오름마을3단지 → 광화문역6번출구 광화문빌딩","first":"","last":"","times":[],"type":"경기","note":""},{"no":"7200파주","dest":"교하차고지 → 숭례문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"7602고양","dest":"고양동종점 고양레저타운 → CM병원","first":"","last":"","times":[],"type":"경기","note":""},{"no":"8773출근","dest":"구산동 → 홍대입구역","first":"05:40","last":"06:20","times":[],"type":"지선","note":""},{"no":"8773퇴근","dest":"선진운수종점 → 홍대입구역","first":"16:55","last":"17:35","times":[],"type":"지선","note":""},{"no":"9709파주","dest":"장터고개 맥금동영업소 → 광화문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"9710파주","dest":"문산읍행정복지센터 → 광화문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"N999고양","dest":"대화역(중) → 구파발역 롯데몰","first":"","last":"","times":[],"type":"경기","note":""},{"no":"고양022B","dest":"덕은LH1단지 DMC한강숲중흥S클래 → DMC해링턴플레이스","first":"","last":"","times":[],"type":"경기","note":""},{"no":"고양075A","dest":"고양중학교 → 디지털미디어시티역","first":"06:00","last":"23:00","times":[],"type":"경기","note":""},{"no":"고양075B","dest":"세원마을입구 → 디지털미디어시티역","first":"05:20","last":"23:00","times":[],"type":"경기","note":""},{"no":"고양077B","dest":"삼송역6번출구 → 사기막골","first":"06:00","last":"21:00","times":[],"type":"경기","note":""},{"no":"새벽A741","dest":"구파발역입구 → 양재역 서초문화예술회관","first":"03:30","last":"03:30","times":[],"type":"간선","note":""},{"no":"서울08출근","dest":"고양시화정역 → DMC역","first":"07:00","last":"07:30","times":[],"type":"간선","note":""},{"no":"서울08퇴근","dest":"DMC역 → 고양시화정역","first":"18:20","last":"18:40","times":[],"type":"간선","note":""},{"no":"양주15-1","dest":"구파발역2번출구 → 예뫼골","first":"19:30","last":"","times":[],"type":"경기","note":""},{"no":"양주37양주","dest":"장흥자연휴양림 → 불광역4번출구","first":"04:00","last":"22:30","times":[],"type":"경기","note":""},{"no":"은평03-1","dest":"12번지건영아파트 → 연신내역6번출구","first":"05:50","last":"23:55","times":[],"type":"마을","note":""},{"no":"은평03-2","dest":"은평성모병원 → 연신내역","first":"06:00","last":"23:30","times":[],"type":"마을","note":""},{"no":"은평08-1","dest":"백련산힐스테이트 → 새절역","first":"06:00","last":"23:30","times":[],"type":"마을","note":""},{"no":"은평08-2","dest":"백련산힐스테이트 → 새절역","first":"06:00","last":"23:30","times":[],"type":"마을","note":""},{"no":"9709N파주","dest":"장터고개 맥금동영업소 → 광화문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"M7111파주","dest":"교하차고지 → 숭례문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"M7119고양","dest":"위시티3 4단지 → 숭례문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"M7154파주","dest":"교하차고지(경유) → 광화문 광화문빌딩","first":"","last":"","times":[],"type":"경기","note":""},{"no":"9710-1파주","dest":"문산읍행정복지센터 → 광화문","first":"","last":"","times":[],"type":"경기","note":""},{"no":"고양075A(향동)","dest":"DMC두산위브더퍼스트 → 디지털미디어시티역","first":"07:02","last":"08:47","times":[],"type":"경기","note":""},{"no":"M7111(예약)파주","dest":"차고지대기 → 숭례문","first":"07:33","last":"08:15","times":[],"type":"경기","note":""},{"no":"M7119(예약)고양","dest":"위시티3 4단지 → 숭례문","first":"05:10","last":"07:40","times":[],"type":"경기","note":""}]};
+const B_NOTE_CITY = "서울시 버스정보시스템(T Data)이 2026-12-13 기준으로 공개한 노선 113개와 은평구 정류장 509곳의 정류장·노선 정보입니다. 서울시는 시내버스 실시간 도착 시각을 공개 API로 제공하지 않아 도착 시각은 담지 않았고, 정류장을 고르면 그 정류장을 지나는 노선과 첫차·막차를 보여 줍니다. 실시간 도착은 서울시 버스정보(bus.go.kr)나 네이버지도에서 정류장 번호로 확인하세요.";
+const B_SRC_CITY = "서울시 버스정보시스템(T Data) 노선·정류장 공개자료 · 2026-12-13";
 const DATA = __DATA__;
 /* 병의원·약국은 경기권 공통 구조에 맞춰 data-clinic.js 로 분리했다. 먼저 합쳐 화면에 쓴다. */
 if (window.EUNPYEONG_CLINIC && window.EUNPYEONG_CLINIC.length){
@@ -2322,7 +2354,7 @@ function renderSubs(){
   }
   if (state.tier === 'events'){
     el.subs.classList.add('on');
-    const subs = EV_SUBS.map(t => [t, t, evSubCount(t), state.evt === t]);
+    const subs = EV_SUBS.map(t => [t, t, evSubCount(t), state.evt === t]).filter(r => r[2] > 0 || r[3]);
     const months = MONTHS.map(m => [m, ymLabel(m), evMonthCount(m), state.evm === m]);
     el.subs.innerHTML = chipRow(null, months, 'm', 'evmon') + chipRow(null, subs, 't', 'evmon');
     return;
@@ -2669,7 +2701,7 @@ const ROUTE_SET = new Set(ROUTE_NOS);
 const routeKey = no => String(no || '').replace(/[^0-9]/g, '');
 /* 네이버지도 버스: 은평 시내버스 실시간 위치(노선별 도착·차량 위치) */
 const naverBusUrl = no => {
-  const q = encodeURIComponent('은평 ' + no + '번 버스');
+  const q = encodeURIComponent('서울 은평구 ' + no + '번 버스');
   return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
     ? 'https://m.map.naver.com/bus/search?query=' + q
     : 'https://map.naver.com/p/search/' + q;
@@ -4500,6 +4532,8 @@ function nsFastMore(nodes){
    기본 정류장 프리페치가 끝난 뒤 화면 상단 거점 버튼(상위 4곳)의 도착정보를 1.5초 간격으로
    미리 받아 45초 캐시에 넣는다. 거점 버튼을 눌러도 '확인 중' 없이 곧바로 도착 시간이 뜬다. */
 function nsHubPrefetch(){
+  /* 서울 시내버스는 TAGO 도착정보가 없어 거점 프리페치 호출을 하지 않는다 */
+  if ((typeof NS_CITY !== 'undefined' && NS_CITY === '11') || window.__SEOUL_STATIC_BUS) return;
   if (NSF.hubPre) return;
   const all = (NSTOP.all && NSTOP.all.length) ? NSTOP.all : ((typeof nsStopsSync === 'function') ? nsStopsSync() : null);
   if (!all || !all.length) return;                       /* 정류장 목록이 아직 없으면 다음 호출에서 */
@@ -4597,6 +4631,7 @@ function nsStopTop3(nodeId){
 /* 정류장 카드 — ① 캐시/노선 목록으로 0ms 선표시 → ② 실시간 도착이 오면 카드만 교체 */
 function nstopLoad(silent){
   const g = NSTOP.groups[NSTOP.gi];
+  if (!g) return;
   /* 새 정류장을 클릭하면 이전에 진행 중이던 조회는 버리고 방금 클릭한 정류장을 즉시 조회한다 */
   var _q = NSTOP.gi + '|' + (g.name || '') + '|' + ((g.nodes && g.nodes[0] && g.nodes[0].id) || '');
   if (NSTOP.busy && NSTOP.busyQ !== _q){ NSTOP.gen++; NSTOP.busy = false; }
@@ -5316,6 +5351,13 @@ function rlLoad(no){
 }
 function rlStart(no){
   rlStop();
+  /* 서울 시내버스는 TAGO 실시간 위치·도착 자료가 없다 — 30초 폴링 없이 bus.go.kr 안내만 띄운다 */
+  if ((typeof NS_CITY !== 'undefined' && NS_CITY === '11') || window.__SEOUL_STATIC_BUS){
+    rlStatus('none', '서울 시내버스 실시간 도착·버스 위치는 '
+      + '<a class="nstop-link" href="https://bus.go.kr" target="_blank" rel="noopener">서울시 버스정보(bus.go.kr)</a>'
+      + '이나 네이버지도에서 확인하세요', '');
+    return;
+  }
   const key = String(no).replace(/[^0-9]/g, '');
   if (!key) return;
   RM.no = key;
@@ -5365,72 +5407,6 @@ bmList.addEventListener('keydown', e => {
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !bm.hidden) bmClose(); });
 
 
-/* ══ 인피드 특가 카드(리틀리) ══════════════════════════════════════════════
-   🎁 내주변할인 · 🚗 아이 나들이 목록의 3번째 카드 뒤(목록이 3개 미만이면 맨 끝)에
-   기존 .card 모양을 그대로 따르는 특가 카드 1장을 끼워 넣는다.
-   DATA(deal/kids) 배열에는 아무것도 넣지 않으므로 탭 카운트·08:30·14:00 갱신과 무관하다. */
-(function(){
-  if (window.__infeedDealCard) return;
-  window.__infeedDealCard = true;
-  /* 2026-12-08 litt.ly/coupanghalin 실제 특가 기준 — 가격·상품이 바뀌면 이 블록만 고치면 된다. */
-  var DEF = {
-    deal: { icon:'🎁', title:'프로쉬·디딤대·핑크퐁 오늘의 역대급 특가', badge:'오늘만 역대급',
-            desc:'프로쉬 식기세척기 세제 30p 3개 · 버드시아 논슬립 2단 디딤대 · 핑크퐁 한글버스 외 22종',
-            go:'오늘 특가 바로 확인' },
-    kids: { icon:'🎒', title:'영유아 칫솔 6개·이유식 턱받이 오늘의 육아 특가', badge:'육아·겨울 필수',
-            desc:'조르단 스텝1 칫솔 6개 · 티지엠 실리콘 턱받이 · 네이쳐러브메레 유아세제 8개 외',
-            go:'특가 상품 보러가기' }
-  };
-  function infeedCardHTML(kind){
-    var d = DEF[kind];
-    return '<div class="card infeed" data-infeed="' + kind + '">'
-      + '<div class="card-top"><span class="ico" aria-hidden="true">' + d.icon + '</span>'
-      + '<div class="card-id"><h3>' + d.title + '</h3>'
-      + '<span class="chip ifchip">' + d.badge + ' · 쿠팡 로켓배송</span></div></div>'
-      + '<p class="desc">' + d.desc + '</p>'
-      + '<div class="acts"><a class="btn infeed-go" href="https://litt.ly/coupanghalin" target="_blank" rel="noopener" data-infeed-go="' + kind + '">' + d.go + ' →</a></div>'
-      + '</div>';
-  }
-  var busy = false;
-  function infeedMount(){
-    if (busy) return;
-    var list = el && el.list;
-    if (!list) return;
-    busy = true;
-    try{
-      var kind = state && state.tier;
-      var want = (kind === 'deal' || kind === 'kids') ? kind : null;
-      var cur = list.querySelector('[data-infeed]');
-      if (cur && want && cur.getAttribute('data-infeed') === want) return;
-      if (cur && cur.parentNode) cur.parentNode.removeChild(cur);
-      if (!want) return;
-      var cards = list.querySelectorAll('.grid > .card');
-      var box = document.createElement('div');
-      box.innerHTML = infeedCardHTML(want);
-      var card = box.firstChild;
-      if (cards.length >= 3){
-        cards[2].parentNode.insertBefore(card, cards[2].nextSibling);
-      } else if (cards.length){
-        cards[cards.length - 1].parentNode.appendChild(card);
-      } else {
-        var grid = list.querySelector('.grid');
-        (grid || list).appendChild(card);
-      }
-    }catch(e){}
-    finally{ setTimeout(function(){ busy = false; }, 0); }
-  }
-  /* 클릭 집계는 리틀리(litt.ly) 자체 통계로 본다.
-     site_stats 는 조회수·탭 경로만 쓰기 허용이라 littly/* 를 새로 쓰면 거부되므로 시도하지 않는다. */
-  var _renderInfeed = render;
-  render = function(){ _renderInfeed(); infeedMount(); };
-  /* 전주처럼 render() 를 거치지 않고 목록을 다시 그리는 패치(80곳 더 보기)도
-     특가 카드가 사라지지 않도록 목록 변화를 지켜본다. */
-  try{
-    if (window.MutationObserver && el && el.list)
-      new MutationObserver(function(){ infeedMount(); }).observe(el.list, { childList: true });
-  }catch(e){}
-  infeedMount();
-})();
 /* [subscroll] 서브 칩을 다시 그려도 가로 스크롤이 왼쪽으로 돌아가지 않게 (2026-12-10) */
 (function(){
   try{
@@ -5943,6 +5919,7 @@ function passQuery(url){
   } catch(e){}
 })();
 
+window.__SEOUL_STATIC_BUS = 1;
 /* ══ 서울 정적 정류장·노선 모드 (2026-12-13) ══════════════════════════
    서울시는 시내버스 실시간 도착 시각을 공개 API로 제공하지 않는다.
    T Data 공개자료의 정류장·노선을 그대로 보여 주고, 도착 시각은
@@ -5997,7 +5974,7 @@ function nsStaticHub(i){
   if (!hub) return;
   const all = nsSData(), list = [];
   hub.ns.forEach(nm => all.forEach(s => { if (s.nm === nm) list.push({ s:s }); }));
-  nsSShow(list.length ? list : nsSNear(NS_DEF.lat, NS_DEF.lng, 8));
+  nsSShow(list.length ? list.slice(0, 6) : nsSNear(NS_DEF.lat, NS_DEF.lng, 8));
   Array.prototype.forEach.call(document.querySelectorAll('.nstop-hub'), b => {
     b.setAttribute('aria-pressed', Number(b.getAttribute('data-ns-hub')) === i ? 'true' : 'false');
   });
@@ -6040,13 +6017,13 @@ function nstopBind(){
   const run = () => {
     const v = (q && q.value || '').trim();
     if (!sr) return;
-    if (!v){ sr.innerHTML = ''; sr.classList.remove('open'); return; }
+    if (!v){ sr.innerHTML = ''; sr.classList.remove('on'); return; }
     const res = nsSData().filter(s => s.nm.indexOf(v) >= 0).slice(0, 8);
     sr.innerHTML = res.length
       ? res.map(s => '<li role="option"><button type="button" data-ns-pick="' + nsEsc(s.id) + '">' + nsEsc(s.nm)
           + ' <span class="nstop-cd">' + nsEsc(s.no || '') + '</span></button></li>').join('')
       : '<li class="nsmsg">일치하는 정류장이 없습니다.</li>';
-    sr.classList.add('open');
+    sr.classList.add('on');
   };
   if (q) q.addEventListener('input', run);
   if (qc) qc.addEventListener('click', () => { if (q) q.value = ''; run(); });
@@ -6055,7 +6032,7 @@ function nstopBind(){
     if (!b) return;
     const id = b.getAttribute('data-ns-pick');
     const s = nsSData().filter(x => String(x.id) === String(id))[0];
-    if (s){ nsSShow([{ s:s }]); sr.classList.remove('open'); if (q) q.value = s.nm; }
+    if (s){ nsSShow([{ s:s }]); sr.classList.remove('on'); if (q) q.value = s.nm; }
   });
   nsStaticHub(0);
 }
@@ -6065,6 +6042,266 @@ function nstopPrefetch(){}
 function nstopNearby(lat, lng){ nsStaticNearby(lat, lng); }
 function nstopLoad(){}
 function nstopPaint(){}
+</script>
+<style id="heroshare-css">
+/* ══ 🔗 히어로 '설치' 옆 공유 아이콘 버튼 (2026-12-14 시안2) ═════════════
+   탭 아래 알약 버튼 2개는 걷어내고, 제목줄 오른쪽 설치 버튼 옆에 아이콘만 남기다.
+   높이는 설치 버튼과 같게 늘려 맞추고(align-items:stretch), 아이콘만 넣어 폭을 좁게 유지한다. */
+.hero-acts{display:flex;align-items:stretch;gap:6px;flex:0 0 auto}
+.hero-share{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  width:24px;padding:0;border-radius:999px;cursor:pointer;
+  background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.72);color:var(--ink);
+  box-shadow:0 1px 3px rgba(0,0,0,.16);backdrop-filter:blur(6px);
+  -webkit-tap-highlight-color:transparent;
+  transition:background .16s,border-color .16s,color .16s,transform .16s,box-shadow .16s}
+.hero-share svg{width:14.5px;height:14.5px;display:block}
+@media(hover:hover){.hero-share:hover{background:#fff;border-color:#fff;color:var(--green-d)}}
+.hero-share:active{transform:scale(.94)}
+.hero-share:focus-visible{outline:2px solid #ffe08a;outline-offset:2px}
+.hero-share.copied{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 3px 10px rgba(31,107,82,.34)}
+@media(max-width:560px){
+  .hero-acts{gap:5px}
+  .hero-share{width:23px}
+  .hero-share svg{width:13.5px;height:13.5px}
+}
+/* 복사 알림 — 화면 아래 가운데, 카톡에서도 잘 보이게 */
+.shtoast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:140;
+  width:max-content;max-width:min(90vw,420px);padding:11px 18px;border-radius:999px;background:rgba(18,30,25,.95);color:#fff;
+  font-size:12.8px;font-weight:650;letter-spacing:-.02em;line-height:1.4;text-align:center;word-break:keep-all;
+  box-shadow:0 12px 32px rgba(9,20,15,.3);opacity:0;transform:translate(-50%,10px);pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease}
+.shtoast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.shtoast{transition:none}}
+/* 복사가 막힌 브라우저(카톡 인앱 등) — 글을 직접 보여 주고 길게 눌러 복사하게 한다 */
+.shfall{position:fixed;inset:0;z-index:130;display:none;background:rgba(12,22,18,.5);padding:16px}
+.shfall.on{display:flex;align-items:flex-end;justify-content:center}
+.shfall .shf-card{width:100%;max-width:520px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);
+  overflow:auto;background:#fff;border-radius:18px;padding:16px 16px 13px;box-shadow:var(--sh3);overscroll-behavior:contain}
+.shfall h3{margin:0 0 4px;font-size:14px;letter-spacing:-.03em}
+.shfall p{margin:0 0 9px;font-size:12px;color:var(--muted);line-height:1.5;word-break:keep-all}
+.shfall textarea{width:100%;height:150px;padding:10px;border:1px solid var(--line);border-radius:12px;
+  font:inherit;font-size:12px;line-height:1.55;color:var(--ink2);background:#fbfcfa;resize:none}
+.shfall .shf-btns{display:flex;gap:7px;margin-top:10px}
+.shfall .shf-btns button{flex:1;min-height:40px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font:inherit;font-size:13px;font-weight:750;color:var(--ink2);cursor:pointer}
+.shfall .shf-btns .pri{background:var(--green);border-color:var(--green);color:#fff}
+</style>
+<script id="heroshare-js">
+/* ── 🔗 히어로 '설치' 옆 공유 아이콘 버튼 (2026-12-14 시안2) ────────────────
+   · 누르면 단톡방 요약 문구 + URL이 바로 클립보드로 가고 토스트가 뜨다.
+   · 요약 문구는 화면과 같은 데이터에서 그때그때 만든다 — 숫자가 바뀌면 문구도 같이 바뀐다.
+   · 카톡 인앱 브라우저는 클립보드 API 를 막는 경우가 있어 execCommand → 직접 보여 주기 순으로 넘어간다.
+   · 모바일에서 navigator.share 가 있으면 같은 문구를 공유 시트로도 넘긴다(취소해도 복사는 남는다). */
+(function () {
+  'use strict';
+  var btnShare = document.getElementById('heroShare');
+  if (!btnShare) return;
+
+  function nf(n){ return n == null ? '' : Number(n).toLocaleString('ko-KR'); }
+  function toInt(v){ var n = parseInt(String(v == null ? '' : v).replace(/[^0-9]/g, ''), 10); return isNaN(n) ? null : n; }
+  function siteUrl(){
+    var c = document.querySelector('link[rel="canonical"]');
+    var u = (c && c.href) ? c.href : (location.origin + location.pathname);
+    return String(u).replace(/[?#].*$/, '');
+  }
+  function siteName(){
+    var el = document.querySelector('.hero h1 .mark') || document.querySelector('.hero h1');
+    var t = el ? el.textContent.replace(/\s+/g, ' ').trim() : '';
+    if (!t) t = String(document.title || '').split('|')[0].trim();
+    return t.replace(/\s*생활정보$/, '').trim() || t || '우리 동네';
+  }
+  function kst(){ var n = new Date(Date.now() + 9 * 3600e3); return { y:n.getUTCFullYear(), m:n.getUTCMonth() + 1, d:n.getUTCDate(), w:n.getUTCDay() }; }
+  var WD = '일월화수목금토';
+
+  /* 이번 주말(토·일) — 오늘이 주말이면 오늘이 낀 주말 */
+  function weekend(){
+    var t = kst(), w = t.w;
+    var back = (w === 6) ? 0 : (w === 0 ? -1 : 6 - w);
+    var sat = Date.UTC(t.y, t.m - 1, t.d) + back * 864e5;
+    var a = new Date(sat), b = new Date(sat + 864e5);
+    var label = (a.getUTCMonth() === b.getUTCMonth())
+      ? (a.getUTCMonth() + 1) + '/' + a.getUTCDate() + '~' + b.getUTCDate()
+      : (a.getUTCMonth() + 1) + '/' + a.getUTCDate() + '~' + (b.getUTCMonth() + 1) + '/' + b.getUTCDate();
+    return { lo: sat, hi: sat + 864e5, label: label };
+  }
+  function isoMs(s){
+    var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(String(s == null ? '' : s));
+    return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : null;
+  }
+  function weekendEvents(){
+    try {
+      if (typeof EVENTS === 'undefined' || !EVENTS || !EVENTS.length) return null;
+      var wk = weekend(), n = 0;
+      for (var i = 0; i < EVENTS.length; i++) {
+        var e = EVENTS[i], a = isoMs(e && e.a), b = isoMs(e && e.b);
+        if (a == null || b == null) continue;
+        if (a <= wk.hi && b >= wk.lo) n++;
+      }
+      return n;
+    } catch (e) { return null; }
+  }
+  function tabNum(tier){
+    var b = document.querySelector('#tabs button[data-tier="' + tier + '"] .num');
+    return b ? toInt(b.textContent) : null;
+  }
+  function tierCount(tier){
+    try { if (typeof ALL !== 'undefined' && typeof inTier === 'function') return ALL.filter(function (o) { return inTier(o, tier); }).length; } catch (e) {}
+    return tabNum(tier);
+  }
+  function subCount(sub){
+    try { if (typeof ALL !== 'undefined') return ALL.filter(function (o) { return o && o.sub === sub; }).length; } catch (e) {}
+    return null;
+  }
+  function flagCount(flag){
+    try { if (typeof ALL !== 'undefined') return ALL.filter(function (o) { return !!(o && o[flag]); }).length; } catch (e) {}
+    return null;
+  }
+  function kidsShort(){
+    try { if (typeof KIDS !== 'undefined' && KIDS) return KIDS.filter(function (k) { return k && k.band === '1h'; }).length; } catch (e) {}
+    return null;
+  }
+  function dealStats(){
+    try {
+      if (typeof DEALS !== 'undefined' && DEALS && DEALS.length) {
+        var br = 0;
+        for (var i = 0; i < DEALS.length; i++) br += Number(DEALS[i] && DEALS[i].branches) || 0;
+        return { brands: DEALS.length, branches: br };
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  /* 사람이 카톡에 그대로 붙여넣는 문구 — 줄바꿈·이모지 위치까지 손보지 않게 짧게 */
+  function summaryText(){
+    var t = kst(), name = siteName(), L = [];
+    var clinic = tierCount('clinic'), pharm = subCount('약국');
+    var night = flagCount('night'), holiday = flagCount('holiday');
+    var kids = tierCount('kids'), kid1 = kidsShort();
+    var ev = weekendEvents(), wk = weekend();
+    var deals = dealStats();
+    var gu = name.split(' ').pop();
+
+    L.push('[' + name + ' 생활정보] ' + t.m + '월 ' + t.d + '일(' + WD.charAt(t.w) + ') 기준');
+    L.push('');
+    if (clinic) L.push('🏥 병의원·약국 ' + nf(clinic) + '곳' + (pharm ? ' (약국 ' + nf(pharm) + '곳)' : ''));
+    if (night || holiday) {
+      var parts = [];
+      if (night) parts.push('야간진료 ' + nf(night) + '곳');
+      if (holiday) parts.push('일·공휴일 진료 ' + nf(holiday) + '곳');
+      L.push('🌙 ' + parts.join(' · '));
+    }
+    if (kids) L.push('🚗 아이 나들이 ' + nf(kids) + '곳' + (kid1 ? ' (1시간 내 ' + nf(kid1) + '곳)' : ''));
+    if (ev) L.push('🎉 이번 주말(' + wk.label + ') 축제·공연 ' + nf(ev) + '건');
+    if (deals) L.push('🎁 ' + t.m + '월 할인·이벤트 ' + nf(deals.brands) + '개 브랜드' + (deals.branches ? ' (' + gu + ' ' + nf(deals.branches) + '개 지점)' : ''));
+    L.push('');
+    L.push('야간·휴일 진료, 마트 휴무일, 아이 나들이까지 한 번에 확인하세요.');
+    L.push('👉 ' + siteUrl());
+    return L.join('\n');
+  }
+  function safeSummary(){
+    try { return summaryText(); } catch (e) { return '[' + siteName() + ' 생활정보]\n👉 ' + siteUrl(); }
+  }
+
+  var toastEl = null, toastTimer = 0;
+  function toast(msg){
+    if (!toastEl) {
+      toastEl = document.createElement('div');
+      toastEl.className = 'shtoast';
+      toastEl.setAttribute('role', 'status');
+      toastEl.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('on'); }, 2600);
+  }
+
+  function legacyCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.left = '0';
+      ta.style.width = '1px'; ta.style.height = '1px';
+      ta.style.opacity = '0'; ta.style.pointerEvents = 'none';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try { ta.setSelectionRange(0, text.length); } catch (e) {}
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function copyText(text){
+    return new Promise(function (resolve) {
+      var done = false;
+      function finish(v){ if (done) return; done = true; resolve(v); }
+      function fallback(){ finish(legacyCopy(text)); }
+      var guard = setTimeout(fallback, 1200);
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(
+            function () { clearTimeout(guard); finish(true); },
+            function () { clearTimeout(guard); fallback(); }
+          );
+        } else { clearTimeout(guard); fallback(); }
+      } catch (e) { clearTimeout(guard); fallback(); }
+    });
+  }
+
+  var sheet = null;
+  function showSheet(text){
+    if (!sheet) {
+      sheet = document.createElement('div');
+      sheet.className = 'shfall';
+      sheet.innerHTML = '<div class="shf-card" role="dialog" aria-modal="true" aria-labelledby="shfT">'
+        + '<h3 id="shfT">복사가 안 될 때</h3>'
+        + '<p>아래 글을 길게 눌러 전체 선택한 뒤 복사해서 카톡에 붙여넣어 주세요.</p>'
+        + '<textarea readonly aria-label="붙여넣을 글"></textarea>'
+        + '<div class="shf-btns"><button type="button" class="shf-cancel">닫기</button>'
+        + '<button type="button" class="pri shf-retry">다시 복사</button></div></div>';
+      document.body.appendChild(sheet);
+      sheet.addEventListener('click', function (e) {
+        if (e.target === sheet || (e.target.className || '').indexOf('shf-cancel') > -1) sheet.classList.remove('on');
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && sheet.classList.contains('on')) sheet.classList.remove('on');
+      });
+      sheet.querySelector('.shf-retry').addEventListener('click', function () {
+        var ta = sheet.querySelector('textarea');
+        ta.focus(); ta.select();
+        var ok = legacyCopy(ta.value);
+        if (ok) sheet.classList.remove('on');
+        toast(ok ? '카톡·단톡방용 요약이 복사됐어요!' : '글을 길게 눌러 복사해 주세요.');
+      });
+    }
+    sheet.querySelector('textarea').value = text;
+    sheet.classList.add('on');
+  }
+
+  function flashCopied(){
+    btnShare.classList.add('copied');
+    clearTimeout(flashCopied.t);
+    flashCopied.t = setTimeout(function () { btnShare.classList.remove('copied'); }, 1500);
+  }
+
+  /* 클릭 한 번 = 요약 문구 복사 + 토스트. 공유 시트가 있는 기기에서는 같은 문구를 그쪽으로도 넘긴다. */
+  btnShare.addEventListener('click', function () {
+    var text = safeSummary();
+    copyText(text).then(function (ok) {
+      if (ok) { flashCopied(); toast('📋 단톡방 요약 문구가 복사됐어요!'); }
+      else { showSheet(text); }   /* 복사가 막히면 시트가 안내를 대신한다 */
+    });
+    if (navigator.share) {         /* 카톡이 바로 뜬다 — 사용자가 닫아도 위 복사·토스트는 그대로 남는다 */
+      try {
+        var p = navigator.share({ title: siteName() + ' 생활정보', text: text });
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      } catch (e) {}
+    }
+  });
+})();
 </script>
 
 <style id="xmasbar-css">
